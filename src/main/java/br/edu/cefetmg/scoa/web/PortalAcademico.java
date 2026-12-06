@@ -21,6 +21,7 @@ public final class PortalAcademico implements AutoCloseable {
     private final HttpServer servidor;
     private final Conexoes conexoes;
     private final AcoesAcademicasWeb acoes;
+    private final String catalogoPermitido;
     private final Map<String,SessaoPortal> sessoes=new ConcurrentHashMap<>();
     private final Map<String,Instant> entradas=new ConcurrentHashMap<>();
     private final Deque<Instant> tentativas=new ArrayDeque<>();
@@ -41,21 +42,26 @@ public final class PortalAcademico implements AutoCloseable {
         String resultado; int status=200;
         Pendente(Acao acao,Preparacao preparacao) { this.acao=acao; this.preparacao=preparacao; }
     }
-    public PortalAcademico(int porta,Conexoes conexoes) throws IOException { this(porta,conexoes,AcoesAcademicasWeb.criar()); }
+    public PortalAcademico(int porta,Conexoes conexoes) throws IOException { this(porta,conexoes,AcoesAcademicasWeb.criar(),"scoa_java_teste"); }
+    public PortalAcademico(int porta,Conexoes conexoes,ConfiguracaoPortal configuracao) throws IOException {
+        this(porta,conexoes,AcoesAcademicasWeb.criar(),Objects.requireNonNull(configuracao).catalogo());
+    }
     PortalAcademico(int porta,Conexoes conexoes,AcoesAcademicasWeb acoes) throws IOException {
+        this(porta,conexoes,acoes,"scoa_java_teste");
+    }
+    private PortalAcademico(int porta,Conexoes conexoes,AcoesAcademicasWeb acoes,String catalogoPermitido) throws IOException {
         this.conexoes=Objects.requireNonNull(conexoes); this.acoes=Objects.requireNonNull(acoes);
+        this.catalogoPermitido=catalogoPermitido;
         servidor=HttpServer.create(new InetSocketAddress(InetAddress.getByName("127.0.0.1"),porta),32);
         servidor.createContext("/",this::atender); servidor.setExecutor(executor);
     }
     public void iniciar() { servidor.start(); limpeza.scheduleAtFixedRate(this::limpar,30,30,TimeUnit.SECONDS); }
     public int porta() { return servidor.getAddress().getPort(); }
     public static void main(String[] args) throws Exception {
-        String url=System.getenv("SCOA_DB_URL");
-        if(url==null || !url.matches("jdbc:mysql://[^/]+/scoa_java_teste(?:\\?.*)?"))
-            throw new IllegalStateException("Configure explicitamente SCOA_DB_URL para a instância preparada de scoa_java_teste antes de iniciar o portal.");
+        var configuracao=ConfiguracaoPortal.doAmbiente(System.getenv());
         int porta=Integer.parseInt(System.getenv().getOrDefault("SCOA_HTTP_PORT","8080"));
         if(porta<1 || porta>65535) throw new IllegalArgumentException("Porta HTTP inválida.");
-        var portal=new PortalAcademico(porta,ConexaoMySql::abrir);
+        var portal=new PortalAcademico(porta,ConexaoMySql::abrir,configuracao);
         Runtime.getRuntime().addShutdownHook(new Thread(portal::close)); portal.iniciar();
         System.out.println("SCOA — Portal acadêmico local: http://127.0.0.1:"+portal.porta()+"/ | Encerre a execução para parar.");
     }
@@ -144,7 +150,7 @@ public final class PortalAcademico implements AutoCloseable {
         if(!vagasSessoes.tryAcquire()) {login(x,503,"O portal atingiu o limite de sessões. Tente novamente depois.");return;}
         Connection c=null;boolean reservada=true;
         try {
-            c=conexoes.abrir(); if(!"scoa_java_teste".equals(c.getCatalog())) throw new IllegalStateException("Portal do protótipo exige scoa_java_teste.");
+            c=conexoes.abrir(); if(!catalogoPermitido.equals(c.getCatalog())) throw new IllegalStateException("A conexão não corresponde ao banco configurado para o portal.");
             var s=new SegurancaJdbc(c).entrar(f.obrigatorio("login"),f.valores().getOrDefault("senha","").toCharArray());
             String sid=token();sessoes.put(sid,new SessaoPortal(c,s,vagasSessoes::release));c=null;reservada=false;
             String anterior=cookie(x,COOKIE);if(anterior!=null){var antiga=sessoes.remove(anterior);if(antiga!=null)synchronized(antiga){antiga.fechar();}}

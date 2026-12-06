@@ -2,9 +2,11 @@
 
 Protótipo acadêmico em **Java e MySQL**, desenvolvido para Engenharia de Software. O recorte desta entrega é o **Módulo Acadêmico**.
 
-**Versão atual: 0.14.0 — fechada em 06/12/2026.** A atualização reúne portal local, diário, gestão, matrícula, transferências, documentos e relatórios. O autor declarou concluídos os 12 casos funcionais no Chrome; a conferência registra a ressalva do cenário B no lote. A regressão final aprovou **206 unitários e 436 integrações**, sem falhas, erros ou ignorados.
+**Versão atual: 0.14.1 — preparada em 06/12/2026.** Mantém o módulo acadêmico da v0.14.0 e acrescenta a seleção explícita de banco oficial ou de teste no portal. A regressão da revisão aprovou **212 unitários e 436 integrações**, sem falhas, erros ou ignorados. O aceite dos 12 casos funcionais no Chrome pertence à linha de base v0.14.0, com as ressalvas registradas.
 
 [Documentação](docs/README.md) · [Entrega v0.14](docs/SCOA_Entrega_v0_14.md) · [Matriz acadêmica](docs/SCOA_Matriz_Academica_v0_14.md) · [Evidências reais](docs/testes/publicados/execucao_autor_v0_14/CAPTURAS.md) · [Plano até a entrega de 07/12](docs/SCOA_Plano_Entrega_2026_12_06.md)
+
+[Revisão para a apresentação: execução oficial e arquitetura atual](docs/SCOA_Entrega_Apresentacao_2026_12_07.md) · [Regressão da v0.14.1](docs/testes/publicados/execucao_codex_v0_14_1/RESULTADOS.md)
 
 ## Percursos disponíveis
 
@@ -26,6 +28,7 @@ A [documentação das evidências](docs/testes/publicados/execucao_autor_v0_14/C
 | Evidência | Resultado |
 | --- | --- |
 | Regressão final Codex, 06/12/2026 | 206 unitários + 436 integrações; BUILD SUCCESS; zero falhas, erros ou ignorados. |
+| Revisão v0.14.1, 06/12/2026 | 212 unitários + 436 integrações; BUILD SUCCESS em 02:52 min; seis novos testes da seleção de ambiente. |
 | Rodada funcional do autor | 12 casos declarados concluídos, somente Chrome. B ficou MANUAL por plano ausente; o caso de plano válido sem oferta passou automaticamente. |
 | Exportações e recuperação | Oito downloads conferem com os arquivos arquivados; snapshot final restaurado em cópia e conferido. |
 
@@ -33,9 +36,9 @@ A [documentação das evidências](docs/testes/publicados/execucao_autor_v0_14/C
 
 ## Executar e desenvolver
 
-Requisitos verificados: **JDK 25.0.1**, **Maven 3.9.11** pelo wrapper e **MySQL 8.0.46**. O [portal local](docs/SCOA_Portal_Academico_v0_14.md) usa explicitamente `scoa_java_teste` e escuta em `127.0.0.1`; não aplica migrações ao iniciar. Credenciais e preparação da instância são locais. Não executar migrações em `scoa` como parte deste procedimento.
+Requisitos verificados: **JDK 25.0.1**, **Maven 3.9.11** pelo wrapper e **MySQL 8.0.46**. O portal escuta em `127.0.0.1` e não aplica migrações ao iniciar. O padrão continua sendo `SCOA_AMBIENTE=TESTE`, com URL explícita para `scoa_java_teste`. O banco `scoa` exige `SCOA_AMBIENTE=OFICIAL` e URL correspondente; o catálogo real da conexão é conferido antes de autenticar. [Configuração e preparação oficial](docs/SCOA_Entrega_Apresentacao_2026_12_07.md). Credenciais permanecem locais.
 
-Abra o projeto Maven no IntelliJ e siga a configuração documentada do portal ou do console. O POM produz `target/scoa-0.14.0.jar`, com dependências externas declaradas; ele não é apresentado como executável autocontido. Para a conferência automatizada, utilize o wrapper e o perfil `mysql-it` em uma instância de teste própria, conforme [a documentação](docs/README.md).
+Abra o projeto Maven no IntelliJ e siga a configuração documentada do portal ou do console. O POM produz `target/scoa-0.14.1.jar`, com dependências externas declaradas; ele não é apresentado como executável autocontido. Para a conferência automatizada, utilize o wrapper e o perfil `mysql-it` em uma instância de teste própria, conforme [a documentação](docs/README.md). Os testes de integração continuam separados do banco oficial.
 
 ## Alcance e próximos passos
 

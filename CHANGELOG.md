@@ -1,5 +1,12 @@
 # Alterações do SCOA
 
+## 0.14.1 — preparação da apresentação em 06/12/2026
+
+- Portal aceita `scoa` somente com `SCOA_AMBIENTE=OFICIAL` e URL correspondente. TESTE continua padrão; a conexão real precisa pertencer ao catálogo selecionado antes da autenticação.
+- Seis testes de configuração; regressão completa de 212 unitários e 436 integrações aprovada. O aceite manual de 12 casos permanece identificado como evidência da v0.14.0.
+- Banco oficial local inventariado e preservado em backup; V006–V024 validadas antes em cópia e aplicadas em etapa autorizada, de 71 para 104 tabelas, preservando os registros existentes. Contas fictícias da apresentação conferidas por HTTP, boletim e exportações reais.
+- README e instruções distinguem execução oficial, instância de testes, arquitetura atual e preparação privada dos dados. Nenhuma credencial, dump ou dado demonstrativo privado é publicado.
+
 ## 0.14.0 — fechada em 06/12/2026
 
 - Atualização ampliada do protótipo acadêmico: portal local, conta/vínculos e concessões, diário por tempos, plano versionado/lote, transferências efetivas, gestão, documentos, manifestações, exportações PDF/XLSX e regras com vigência futura. Matriz de 28 RF/30 UC.

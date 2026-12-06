@@ -1,0 +1,11 @@
+SCOA — revisão 0.14.1 / seleção de ambiente do portal
+Executor: Codex; fim da regressão 06/12/2026 19:52:20 UTC-03; duração 02:52 min
+SO Windows 11; Java 25.0.1; Maven 3.9.11; MySQL 8.0.46
+Comando: verify -Pmysql-it, offline com cache isolado
+Testes: schema scoa_java_teste, instância técnica local porta 33390, encerrada ao final
+Unitários: 212; integração: 436; falhas/erros/ignorados: zero; BUILD SUCCESS
+Cópia do banco oficial: restauração/migrações de 71 para 104 tabelas; registros anteriores preservados
+SQL da apresentação: preparação fictícia identificada; ensaio de nota por HTTP na cópia, sem repetir o mesmo lançamento no oficial
+Conferência oficial: seis contas autenticadas por HTTP, boletim e arquivos PDF/XLSX; registros anteriores preservados
+Metadados do POM atualizados para 0.14.1 após a regressão das mesmas fontes Java; empacotamento conferido separadamente
+Credenciais, SQLs de carga privada, dumps e XML/TXT brutos não publicados

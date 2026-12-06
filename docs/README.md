@@ -1,6 +1,6 @@
 # Documentação do SCOA
 
-**Versão atual: 0.14.0, fechada em 06/12/2026.** Atualização ampliada do protótipo acadêmico, com regressão final 206/436 e 12 casos funcionais declarados concluídos pelo autor no Chrome. A ressalva de preparação do candidato B no lote e os limites de navegador estão nos relatórios.
+**Versão atual: 0.14.1, preparada em 06/12/2026.** Seleção explícita de ambiente oficial/teste no portal e regressão 212/436. A linha de base v0.14.0 conserva o aceite dos 12 casos funcionais no Chrome e suas ressalvas. [Arquitetura atual e execução oficial](SCOA_Entrega_Apresentacao_2026_12_07.md); [resultados desta revisão](testes/publicados/execucao_codex_v0_14_1/RESULTADOS.md).
 
 ## Começar pela entrega atual
 
@@ -18,7 +18,7 @@
 
 ## Execução e testes
 
-Utilizar JDK 25, Maven pelo wrapper e MySQL de teste. A aplicação e o portal exigem configuração local explícita e `scoa_java_teste`; não inicializam a base nem migram `scoa`. O perfil Maven `mysql-it` executa integrações em uma instância preparada com o DDL de testes e V006 a V024. Os comandos dependem da credencial local, que permanece fora do repositório. O JAR gerado usa as dependências declaradas no POM e não é anunciado como autocontido.
+Utilizar JDK 25 e Maven pelo wrapper. O portal exige URL local configurada e correspondência com o ambiente selecionado: TESTE (padrão), `scoa_java_teste`; OFICIAL (explícito), `scoa`. Não inicializa nem migra o banco ao abrir. A preparação oficial exige inventário, backup e migrações em etapa própria. O perfil Maven `mysql-it` continua exclusivo de uma instância de teste preparada com o DDL de testes e V006 a V024. Credenciais permanecem fora do repositório. O JAR usa dependências externas declaradas no POM.
 
 ## Histórico
 

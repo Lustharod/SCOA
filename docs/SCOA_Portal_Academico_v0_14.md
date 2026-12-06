@@ -1,10 +1,12 @@
 # Portal acadêmico local — v0.14 fechada
 
+**Atualização v0.14.1:** o portal também aceita o banco oficial `scoa` mediante `SCOA_AMBIENTE=OFICIAL` e URL correspondente. O procedimento abaixo descreve o ambiente de teste, que continua padrão. Consulte [execução oficial e arquitetura atual](SCOA_Entrega_Apresentacao_2026_12_07.md) para a preparação separada do oficial.
+
 O portal disponibiliza os percursos acadêmicos no navegador, utilizando a mesma conta, os mesmos vínculos e as mesmas regras do console. O autor declarou os 12 casos funcionais concluídos no Chrome em 06/12/2026; a [entrega](SCOA_Entrega_v0_14.md) registra as ressalvas de cobertura.
 
 ## Como executar
 
-Use Java 25, as dependências do `pom.xml` e uma instância preparada exclusivamente de `scoa_java_teste`, com o DDL de testes e V006 a V024. O portal não cria a base nem aplica migrações. A preparação e as credenciais do ambiente do autor permanecem privadas.
+Para executar no ambiente de teste, use Java 25, as dependências do `pom.xml`, `SCOA_AMBIENTE=TESTE` e uma instância preparada de `scoa_java_teste`, com o DDL de testes e V006 a V024. O portal não cria a base nem aplica migrações. A preparação e as credenciais do ambiente do autor permanecem privadas.
 
 Na configuração de execução do IntelliJ, informe as variáveis locais:
 

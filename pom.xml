@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>br.edu.cefetmg</groupId>
     <artifactId>scoa</artifactId>
-    <version>0.14.0</version>
+    <version>0.14.1</version>
     <name>SCOA</name>
     <description>Controle acadêmico: acesso, matrículas, diário, gestão e relatórios.</description>
     <properties>

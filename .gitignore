@@ -287,3 +287,11 @@ Thumbs.db
 !/docs/testes/publicados/execucao_autor_v0_14/capturas/04_lote.png
 !/docs/testes/publicados/execucao_autor_v0_14/capturas/05_equivalencias.png
 !/docs/testes/publicados/execucao_autor_v0_14/capturas/06_historico.png
+
+# Revisão de apresentação: somente textos e resultados agregados
+!/docs/SCOA_Entrega_Apresentacao_2026_12_07.md
+!/docs/testes/publicados/execucao_codex_v0_14_1/
+/docs/testes/publicados/execucao_codex_v0_14_1/*
+!/docs/testes/publicados/execucao_codex_v0_14_1/RESULTADOS.md
+!/docs/testes/publicados/execucao_codex_v0_14_1/ambiente.txt
+!/docs/testes/publicados/execucao_codex_v0_14_1/FONTES_SHA256.json
