@@ -1,6 +1,6 @@
-# Atualização acadêmica v0.14 — em desenvolvimento
+# Atualização acadêmica — versão 0.14.0 fechada
 
-Base: v0.13 fechada em `f5107209c26aa80ca83ef7cf9b3f3477c5e1d899`. Esta atualização amplia somente o Módulo Acadêmico. Ainda não representa o módulo completo nem o fechamento da v0.14; a validação manual do autor e os demais blocos continuam pendentes.
+Base: v0.13 fechada em `f5107209c26aa80ca83ef7cf9b3f3477c5e1d899`. A v0.14 amplia somente o protótipo do Módulo Acadêmico e foi fechada em 06/12/2026. Regressão final: 206 unitários e 436 integrações, zero falhas/erros/ignorados. O autor declarou os 12 casos funcionais concluídos no Chrome, com a ressalva de preparação de B no lote registrada na [entrega](SCOA_Entrega_v0_14.md). Os incrementos abaixo são registros históricos de seus respectivos momentos; afirmações de aceitação pendente neles não substituem este fechamento.
 
 ## Primeiro incremento implementado
 
@@ -141,10 +141,15 @@ O portal é local, próprio para o protótipo. As verificações HTTP e MySQL n�
 
 ## Limites e próximos blocos
 
-Validação Codex do incremento com portal web local em 25/11/2026: **206 unitários e 434 integrações aprovados**, sem falhas, erros ou ignorados, em instância nova de scoa_java_teste. O [relatório](testes/publicados/execucao_codex_v0_14/RELATORIO.md) detalha cobertura e rastreabilidade. A pedido do autor, a rodada manual será integrada ao fim dos blocos; os testes automáticos continuam durante a implementação.
+Validação Codex do incremento com portal web local em 25/11/2026: **206 unitários e 436 integrações aprovados**, sem falhas, erros ou ignorados, em instância nova de scoa_java_teste. O [relatório](testes/publicados/execucao_codex_v0_14/RELATORIO.md) detalha cobertura e rastreabilidade. A pedido do autor, a rodada manual será integrada ao fim dos blocos; os testes automáticos continuam durante a implementação.
 
 O conjunto segue para aceitação manual integrada e revisão final da documentação. Geração/assinatura oficial de documentos não está implementada; o fluxo aprovado atual é solicitação/acompanhamento e atendimento. O portal local está implementado; compatibilidade manual entre navegadores e implantação institucional não são presumidas.
 
 As camadas JDBC básicas mantêm as regras de persistência e são usadas pelas fixtures e pela regressão legada. Os serviços de entrada do executável usam `RepositoriosAcademicosAutorizados` ou repositórios que já exigem a sessão. O portal usa essa fronteira ou repositórios que já exigem a sessão; consultas de navegação próprias derivam a identidade da sessão e não expõem repositórios básicos sem autorização.
 
 Desenvolvimento e testes usam exclusivamente `scoa_java_teste`, em instância nova. As migrações V013 a V024 não devem ser aplicadas automaticamente à base do autor ou ao schema `scoa`. Word editável, decisões detalhadas, guias, configurações, credenciais e evidências brutas permanecem privados.
+
+
+## Fechamento de 06/12/2026
+
+Versão Maven 0.14.0 e rótulo explícito do protocolo de retificação. BUILD SUCCESS 17:07:44 UTC−03, 10:17 min, 206/436 e 240 hashes antes/depois idênticos. Autor no Chrome; B foi MANUAL por plano ausente, enquanto plano válido sem oferta tem evidência automática. Transferências manuais em D+8/D+15, sem alegar demonstração dos limites exatos. Snapshot final restaurado e oito PDF/XLSX conferidos com os BLOBs. [Relatório do autor](testes/publicados/execucao_autor_v0_14/RELATORIO.md) e [plano da entrega](SCOA_Plano_Entrega_2026_12_06.md). Word e originais privados; nenhuma migração de scoa.

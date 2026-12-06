@@ -1,35 +1,14 @@
 # Alterações do SCOA
 
-## 0.14.0-SNAPSHOT — em desenvolvimento
+## 0.14.0 — fechada em 06/12/2026
 
-- OC-V14-01: corrigido o envio dos formulários locais no navegador com Referrer-Policy same-origin; origens nulas/externas e cross-site continuam recusados. Dois testes HTTP adicionais e limites para execução/limpeza. Regressão final: 206 unitários e 436 integrações aprovados; entrada corrigida confirmada pelo autor, aceitação manual completa pendente.
-
-- Portal web local com áreas por vínculos e concessões: aluno, docência, secretaria, coordenação/gestão, relatórios e administração. Reutiliza autorização/regras existentes; confirmações não duplicam operações, downloads entregam os arquivos arquivados e sessões usam conexões separadas. Navegação por referências acadêmicas, boletim e diário completo em tela, preservação de legado desconhecido. Regressão Codex: 206 unitários e 434 integrações aprovados; rodada manual e fechamento pendentes.
-
-- Menu 32 e V024: parâmetros acadêmicos em versões imutáveis, selecionadas explicitamente somente para períodos futuros. Prazos de inscrição/cancelamento/transferência/retificação, tolerância de atraso, frequência mínima e médias usam a seleção do período. Resultados e retificações novos registram a origem das regras; dados anteriores não são recalculados. Regressão Codex: 197 unitários e 411 integrações aprovados; manual integrado pendente.
-
-- Menu 31 e V023: administração de perfis técnicos e concessões por conta, permissões atuais nas sessões, versões e histórico de mudanças. Perfis compartilhados exibem contas afetadas; último administrador ativo protegido. Conta inativa bloqueia acesso e revoga a sessão antiga mesmo após reativação, preservando credenciais e vínculos. Catálogo acadêmico conserva permissões de outros módulos. Regressão Codex: 190 unitários e 390 integrações aprovados.
-
-- Menu 30 e V022: relatórios Censo/ENADE demonstrativos, diário completo dos registros por docente/gestão, histórico e plano próprios; prévia e confirmação, revalidação e arquivos reais PDF/XLSX arquivados com autoria e SHA-256. Repetição não duplica; revogação impede acesso inclusive ao arquivo anterior; amostras visuais sintéticas identificadas. Sem estimativa de aptidão/conclusão de curso ou assinatura oficial. Regressão Codex: 188 unitários e 370 integrações aprovados; manual integrado pendente.
-
-- Menu 29 e V021: horários por tempos oficiais podem existir sem sala; alocação/retirada posterior preserva dias, tempos e IDs. Versões, motivo e autoria no histórico; cancelamento sem exclusão. Elegibilidade, consulta do aluno, planejamento, diário e capacidade consideram horários ativos. Mudanças de tempos com inscrições/aulas são recusadas; sala pode ser mantida separadamente. Regressão Codex: 180 unitários e 348 integrações aprovados, manual integrado pendente.
-
-- Menu 28 e V020: processos externos de entrada e saída, acompanhamento documental, versões e decisões explícitas. Entrada abre vínculo na mesma pessoa/conta; saída preserva origem como TRANSFERIDO, cancela inscrições com retenção de vagas e bloqueia até regularizar a biblioteca. Repetições não duplicam efeitos; falhas desfazem toda a efetivação. Equivalências externas continuam no processo formal. Regressão Codex: 178 unitários e 330 integrações aprovados.
-
-- Menu 27: metas/prazos docentes com autoria, versões e histórico; avaliações filtradas; consulta e auditoria do diário com retrato imutável; monitoramento do discente sem conclusão presumida. Gestor explícito acompanha todos os cursos, coordenação somente seus cursos; turmas compartilhadas preservam o alcance por curso. ADMIN técnico não substitui o vínculo de gestor. V019 preserva dados legados e separa vínculo, metas e auditoria. Regressão Codex: 175 unitários e 307 integrações, zero falhas/erros/ignorados; testes manuais integrados pendentes.
-- Menu 25: plano institucional registrado por versões, com prévia, revalidação, autoria e retrato dos componentes/ofertas. Consulta própria não cria nem atualiza plano; informa alteração posterior ou inconsistência. V017 preserva planos legados e conciliações.
-- Menu 26: rematrícula institucional em lote por curso/períodos/seleção de matrículas, com propostas, ocorrências, repetição segura e preservação dos mesmos vínculos. Nenhuma inscrição automática; sem turma sugerida disponível, toda a rematrícula do candidato é encaminhada para análise manual. V018 registra lotes e propostas, reutilizando validações da renovação individual.
-- Regressão Codex do incremento com plano e lote: 172 unitários e 289 integrações aprovados em 25/11/2026. A rodada manual do autor será integrada ao final dos blocos; testes automáticos continuam durante o desenvolvimento.
-
-- Menu 24: diário operacional por tempos, pauta/conteúdo, avaliações P1/P2/PF separadas, notas versionadas, retirada de nota com histórico e frequência manual/simulada. A carga usa horas de 60 minutos (60 h = 72 tempos); tempos anteriores à inscrição ficam fora dos 75%. Eventos fictícios não duplicam presença nem sobrescrevem chamada. Fechamento docente usa os lançamentos, preservando o cálculo anterior e a retificação posterior. V016 conserva o legado sem autoria/tipo/tempo presumidos.
-- Regressão Codex do incremento com diário aprovada em 25/11/2026: 166 unitários e 262 integrações, sem falhas, erros ou ignorados. Relatórios e hashes atualizados; validação manual do autor ainda pendente.
-
-- Protegidos os serviços usados pelos menus acadêmicos legados com sessão e permissões técnicas de consulta/manutenção, separadas dos vínculos acadêmicos. Primeiro fechamento de resultado exige o professor responsável pela turma; auditoria integra a transação.
-- Menu 21: histórico próprio com matrículas, disciplinas, resultados, reconhecimentos e legados, além de sugestões/reclamações com autoria. V013 preserva autores desconhecidos das manifestações antigas.
-- Menu 22: transferência interna efetiva, matrícula de origem preservada como TRANSFERIDO, novo vínculo no destino, cancelamentos até D+45 e regra de vagas D+13/D+14. Aproveitamento automático exige mesma disciplina cadastrada e aprovação formal; V014 preserva origem e fundamento. Retificação com impacto no aproveitamento exige análise.
-- Grade de domínio com tempos de 50 minutos (6 manhã, 6 tarde, 5 noite), intervalos excluídos e tolerância inclusiva de 15 minutos. A integração com aulas e frequência ainda está pendente.
-- Menu 23: solicitação própria de declaração de matrícula/histórico escolar e atendimento da secretaria com concessões específicas, parecer, referência de entrega, versão e histórico. V015 preserva solicitações legadas. Geração/assinatura oficial não implementadas.
-- Esta atualização ainda não é fechamento do módulo acadêmico nem da v0.14. A base estável anterior é a v0.13; os novos incrementos aguardam validação manual do autor.
+- Atualização ampliada do protótipo acadêmico: portal local, conta/vínculos e concessões, diário por tempos, plano versionado/lote, transferências efetivas, gestão, documentos, manifestações, exportações PDF/XLSX e regras com vigência futura. Matriz de 28 RF/30 UC.
+- Regressão final Codex: **206 unitários e 436 integrações**, zero falhas, erros ou ignorados; BUILD SUCCESS 17:07:44 UTC−03, 10:17 min. Hashes de 240 fontes antes/depois idênticos.
+- Autor declarou os 12 casos funcionais concluídos no Chrome. B foi MANUAL por plano ausente; cenário de plano válido sem oferta tem evidência automática e não é atribuído ao manual. Outro navegador/tela estreita pelo autor não confirmados.
+- OC-V14-01 corrigiu a origem do POST local. OC-V14-02 ajustou o roteiro de horários. OC-V14-03 tornou as fases privadas compatíveis com Safe Updates; recuperações e preparações SQL permanecem distintas de operações auditadas.
+- Rótulo explícito do protocolo da solicitação de retificação, sem alterar ID, regra ou histórico.
+- Snapshot final e encerramento normal conferidos; restauração isolada e oito downloads comparados aos arquivos arquivados. Seleção revisada de seis fontes visuais e 14 originais preservados privadamente.
+- README da capa, documentação, matriz, relatórios e plano da entrega de 07/12 atualizados. Word editável, guias, credenciais, configurações e evidências brutas privados. Nenhuma migração de scoa.
 
 ## 0.13.0-SNAPSHOT
 

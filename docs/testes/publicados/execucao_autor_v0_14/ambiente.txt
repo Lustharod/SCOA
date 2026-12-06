@@ -1,0 +1,13 @@
+SCOA 0.14.0 — fechamento da aceitação funcional em 06/12/2026
+SO: Windows 11 amd64
+Java: OpenJDK 25.0.1; Maven: 3.9.11; MySQL: 8.0.46
+Schema exclusivo: scoa_java_teste; 104 tabelas-base e uma visão auxiliar privada
+Instância final do autor: banco 33386, HTTP 8081; retomada de 05/12 14:55:07 a 06/12 16:59:05 UTC-03
+Snapshot final: 331869 bytes; exportação concluída 06/12 16:59:04 UTC-03; restauração conferida em cópia
+Navegador do autor: Chrome 158.0.8127.108; segundo navegador e tela estreita não confirmados pelo autor
+Casos manuais: 12 declarados concluídos; ressalva do caso 07 descrita no relatório
+Automáticos iniciais do autor, 25/11: 206 unitários e 434 integrações, sem falhas/erros/ignorados
+Regressão final Codex, 06/12 17:07:44 UTC-03: 206 unitários e 436 integrações; BUILD SUCCESS; duração Maven 10:17 min
+Não somar rodadas históricas. Recuperação/restauração e SQL de fixture não são casos manuais nem atos auditados do portal.
+Originais: 14 arquivos; seis fontes visuais selecionadas, mantidas privadas. Oito downloads PDF/XLSX conferem com os BLOBs arquivados.
+Nenhuma migração de scoa. Credenciais, configuração, Word e evidências brutas privados.

@@ -1,6 +1,6 @@
-# Portal acadêmico local — v0.14 em aceitação
+# Portal acadêmico local — v0.14 fechada
 
-O portal disponibiliza os percursos acadêmicos no navegador, utilizando a mesma conta, os mesmos vínculos e as mesmas regras do console. A rodada manual integrada do autor ainda é necessária para o fechamento da v0.14.
+O portal disponibiliza os percursos acadêmicos no navegador, utilizando a mesma conta, os mesmos vínculos e as mesmas regras do console. O autor declarou os 12 casos funcionais concluídos no Chrome em 06/12/2026; a [entrega](SCOA_Entrega_v0_14.md) registra as ressalvas de cobertura.
 
 ## Como executar
 
@@ -56,7 +56,7 @@ O [contrato de frequência simulada](SCOA_Contrato_Frequencia_v0_14.md) descreve
 
 Os testes HTTP usam as regras JDBC reais; há também testes com conexões MySQL distintas para sessões simultâneas e revogação por outra conexão. [Resultados e ambiente](testes/publicados/execucao_codex_v0_14/RELATORIO.md) e [matriz acadêmica](SCOA_Matriz_Academica_v0_14.md).
 
-O portal usa HTML e CSS sem dependência de scripts/CDNs externos. As amostras de renderização selecionadas são sintéticas e identificadas no [manifesto visual](testes/publicados/execucao_codex_v0_14/AMOSTRAS.md). Conferência com Edge não é registrada como teste de Chrome ou Firefox; a compatibilidade manual nesses navegadores permanece pendente.
+O portal usa HTML e CSS sem dependência de scripts/CDNs externos. As amostras de renderização selecionadas são sintéticas e identificadas no [manifesto visual](testes/publicados/execucao_codex_v0_14/AMOSTRAS.md). A conferência técnica anterior com Edge não é teste de Firefox nem aceite do autor. O autor executou no Chrome; segundo navegador e tela estreita pelo autor não foram confirmados.
 
 Sessão: até duas horas, com expiração após 30 minutos sem uso. Sair fecha sua conexão. Inativação/revogação bloqueia o acesso seguinte; reativar exige novo login. As confirmações pendentes expiram em dez minutos. Dados, senhas, configuração e evidências brutas permanecem privados. O portal local não constitui implantação institucional nem comprovação de disponibilidade, carga máxima, prazo de resposta ou backup institucional.
 
@@ -66,4 +66,7 @@ Durante o início da rodada manual, o autor encontrou “Origem não autorizada�
 
 A resposta passou a usar `Referrer-Policy: same-origin`. Isso conserva a origem dos formulários locais e mantém a recusa de origem nula, externa ou metadado `cross-site`; CSRF, cookies e autorização continuam exigidos. Os POST normais da bateria HTTP agora incluem a origem local; casos específicos verificam recusa de `null` sem consumir o nonce válido e recusa de `cross-site` mesmo com origem/token locais.
 
-Digite o endereço local na barra de um navegador no mesmo computador. Abrir o portal e informar credenciais não usa as variáveis de senha do console/IntelliJ. Para execução já preparada, a retomada privada inicia outro processo do portal no mesmo banco, preservando contas, IDs e arquivos; não reaplica migrações nem SQL de fixture. O autor confirmou a entrada corrigida. A aceitação dos demais percursos permanece em andamento. [Rechecagem da correção](testes/publicados/execucao_codex_v0_14/OC_V14_01.md).
+Digite o endereço local na barra de um navegador no mesmo computador. Abrir o portal e informar credenciais não usa as variáveis de senha do console/IntelliJ. Para execução já preparada, a retomada privada inicia outro processo do portal no mesmo banco, preservando contas, IDs e arquivos; não reaplica migrações nem SQL de fixture. O autor concluiu os percursos funcionais no Chrome. O relatório de fechamento distingue esse aceite e as ressalvas de cobertura.
+
+
+Na versão 0.14.0, a resposta de solicitação de retificação identifica o **Protocolo do pedido de retificação**. Esse número é o ID do pedido; não é a inscrição, a conta ou a versão das regras.

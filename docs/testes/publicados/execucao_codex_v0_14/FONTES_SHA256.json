@@ -1,962 +1,242 @@
-[
-  {
-    "path": "database/migrations/V006__matricula_periodo_historico.sql",
-    "sha256": "f619de9c117090b1d8a287da7201b93c73a3b82c43affb9dcdc2af5530e8baf7"
-  },
-  {
-    "path": "database/migrations/V007__inscricao_resultado_contexto.sql",
-    "sha256": "bd77dfb1bffb28152e50e5750d346590619f50bbc520d45807a0497da526d8c7"
-  },
-  {
-    "path": "database/migrations/V008__equivalencia_manual.sql",
-    "sha256": "83603cefc239fe5745398d248091fd5198e4f35719f1b3be51f3215e7d84a9cd"
-  },
-  {
-    "path": "database/migrations/V009__conciliacao_revisao.sql",
-    "sha256": "6caa770116fcefd08e11d2faf38f3e39f1b4ebd56df3d3907078f78c3cb4b4ac"
-  },
-  {
-    "path": "database/migrations/V010__cancelamento_inscricao.sql",
-    "sha256": "c3c954b70f2991d80750e33a984387d46cd5bba974c6ef4a74a5a47d1949041e"
-  },
-  {
-    "path": "database/migrations/V011__retificacao_e_rematricula.sql",
-    "sha256": "669c4a5000fe0775cb74cb39d7a45dab418378069f07dc13d1799be37fd14f27"
-  },
-  {
-    "path": "database/migrations/V012__controle_calendario.sql",
-    "sha256": "385a5e2c82d7d9412f171175ac763caa102f3b6794bc6c00803e3e14ed24be8d"
-  },
-  {
-    "path": "database/migrations/V013__autoria_manifestacao.sql",
-    "sha256": "91f668d0064ef71c9b7b4d9481c75872c2f99c0f7b3468f5cb7d48545648563f"
-  },
-  {
-    "path": "database/migrations/V014__transferencia_interna.sql",
-    "sha256": "49d2eb15aaba75facb9990362b8288ae3336e559aad34dc12508d65babd19e37"
-  },
-  {
-    "path": "database/migrations/V015__solicitacao_documento.sql",
-    "sha256": "d44312c1899d7eeddcd83f6f9454602b226399e6672d1caaee106e45861dfd1a"
-  },
-  {
-    "path": "database/migrations/V016__diario_tempos_avaliacoes.sql",
-    "sha256": "dd9fbf5ed9ceddbe2615ccb32a8cd3d9daac7b93cd78d77705f80d012fb39ef6"
-  },
-  {
-    "path": "database/migrations/V017__plano_institucional_versionado.sql",
-    "sha256": "a753b16c141a888427622e75cd0256f425a47fa33cedddc37a1b359449a8d569"
-  },
-  {
-    "path": "database/migrations/V018__rematricula_lote.sql",
-    "sha256": "d838491878246eff5d85c0073d9283559d658f80b10fa95c26779fdffcf77cef"
-  },
-  {
-    "path": "database/migrations/V019__gestao_academica.sql",
-    "sha256": "b86fbc8f0233a6916bb2ff4eafc6bbcdace214703f1eb6ca736682c1a97ffe0a"
-  },
-  {
-    "path": "database/migrations/V020__transferencia_externa.sql",
-    "sha256": "e674b5c61b7c999dc29d5e23ba2a192b42d7329687aa9a20e7c90756c1b63b7b"
-  },
-  {
-    "path": "database/migrations/V021__horario_independente_sala.sql",
-    "sha256": "b893f1031b0dbce736a2a913d522f222d4fc6f27d5b74595235f85cd6e45d4f8"
-  },
-  {
-    "path": "database/migrations/V022__relatorios_academicos.sql",
-    "sha256": "f95edd889908b6cdac4d3600389ec52481434973cba109dcbf00551a59bca2cd"
-  },
-  {
-    "path": "database/migrations/V023__administracao_acesso_academico.sql",
-    "sha256": "9eac2abd17dcaa731d63ba3ae25d9a2bdf439497c854c03ce2f8215291c77b13"
-  },
-  {
-    "path": "database/migrations/V024__parametros_academicos_versionados.sql",
-    "sha256": "56113dd0f2aec2e682f5d5e209224413c2df7b11fa50350efb02eaf2604691d6"
-  },
-  {
-    "path": "database/SCOA_MySQL8_schema_v7_5.sql",
-    "sha256": "76280f68d978637cd83f66700074482e57c15450331501d8ddcc35404e1523e4"
-  },
-  {
-    "path": "database/tests/SCOA_MySQL8_dados_demo_alocacao_v0_2.sql",
-    "sha256": "ad41e4e15ba7638c7a7309581277d1cceb17101b60a3a46dd350e6c24020e03e"
-  },
-  {
-    "path": "database/tests/SCOA_MySQL8_schema_v7_5_java_teste.sql",
-    "sha256": "60de6b53e377dcd47deb9cd0649175179d3f6b2ff79918ee2496fad13034c4c1"
-  },
-  {
-    "path": "database/tests/SCOA_MySQL8_Teste de integração_v7_5.sql",
-    "sha256": "925a031db2b97016e57a4e21b3978e38e95c742780082387619c6c5cd66e37dc"
-  },
-  {
-    "path": "database/tests/SCOA_Testes_Integracao_BD_v7_5.sql",
-    "sha256": "a58a66448140d68cfc19d05c65144c7be8db5a6a8438075f93a9114c4158060d"
-  },
-  {
-    "path": "pom.xml",
-    "sha256": "628b4a526ed89d331a39791aa0305dac6f6ef439e2447df8f71369ca795736d1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/CodecRelatorioAcademico.java",
-    "sha256": "ce3010a771cfec922dd9eec71905cc86f66bb89af79740db5e7fed7805bfe76c"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ExportadorRelatorioAcademico.java",
-    "sha256": "501161c20cfc126f943c161dab4309e6d1ba90f4788563543038f6f97787ab44"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAdministracaoAcessoAcademico.java",
-    "sha256": "091fb5647326471c7e3aa465abe29c3a8e27f29949aaee657bdac6a55b73373f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAlocacao.java",
-    "sha256": "ecfb0653258106abdcae317a75e8dbac32a0318c1b7f4392507084747f317b95"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAtendimentoAluno.java",
-    "sha256": "b461fdf5303c69e5e30fb81bc47a78a1ae6adeaf47f8a3758c9da6f9d803eb98"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoBaseAcademica.java",
-    "sha256": "3c569c7937f894a6f93cf437a92a295665784fbc6c79d4d59394d03826467d22"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoCadastroAcademico.java",
-    "sha256": "e974f18a256a514444d4f8bf44803d9ac262c8bc5286211c24a44a4d212501df"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoConsultaProcessosAcademicos.java",
-    "sha256": "cda30508f3c0bb652eff8e15b33a0a5a5060a576cc9bb60aa60ebf338d4909d6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoDiarioAcademico.java",
-    "sha256": "3773b89db8c2056a3e36591b58f5e58d15792a1a6463cb8ef6afbaffcf9b55e0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoDocumentoAcademico.java",
-    "sha256": "ea95bdb226ce2b0254797c0382f18df2e999aba3feced60ff68c16c3d2b7f851"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoEquivalencia.java",
-    "sha256": "b357ae6ca3e07f5e5af4485118bb9a707993c64140cd7327db6629a063a8e4d6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoGestaoAcademica.java",
-    "sha256": "39bc48662e2598528146628e15e41bbda7c1be5c6a5f1f59986c1168823138c4"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoHorarioAcademico.java",
-    "sha256": "dc01b62fa80bbe628e382f95cb51c90bbe7be9d3bc4fed3ecf685b4dc681f409"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoInscricao.java",
-    "sha256": "aa6754efcedd24927b43cc226c06445106e16b7febf94cd5506b8d414ffcf599"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoMatricula.java",
-    "sha256": "845dd32d8bb2bbf9bfccd334f67666335d1f1985aa97eba6d3f45bf1a17e0863"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoParametrosAcademicos.java",
-    "sha256": "feb8a451ea2ac8c3862a7a4689964ca5473650a06c4aadfdfad60d08a8b4f169"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoPlanejamento.java",
-    "sha256": "4ace79c429ab2b0d746dcd6332423242bd6fadf098a7027c4effaf2a2302b7ea"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoPlanoInstitucional.java",
-    "sha256": "690c1dfd890323d5553e10f0f2083519dd3ad2067fa1796ddaee397b22390abc"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoProfessoresDisciplinas.java",
-    "sha256": "4f9fdfddc45c836f6000c65e85a40519521f31a3720b4526ce3c72d56282d150"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoRelatorioAcademico.java",
-    "sha256": "dcd62392a750f7f5b892b7b6df4858cfb747d5367f63291711b672648b35dcd1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoRematriculaLote.java",
-    "sha256": "e12f73bac5f19b819563fe7693efee676aadab66701b9fe7ff724d2d4186113a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoSala.java",
-    "sha256": "67a5d37f245d14416aa43d6922468f1401984cd23e9c01bb54ee60c297a62ca0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoTransferenciaExterna.java",
-    "sha256": "b6455fbad35360a438b17c704e07c95aa9ff905f33ce6e30ba0f0e087e9ca337"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoTransferenciaInterna.java",
-    "sha256": "ec302c406e3b59f994efafdd04e9e834d3e49420ff6a3c64f599d3e3ab2bd52e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAdministracaoAcessoAcademico.java",
-    "sha256": "e60d490343cc5eb2df52de2b6488b293876c1f9459a9ad77c3246a4206a937b2"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAjustesAcademicos.java",
-    "sha256": "db5425c81358adc99179cd9b6825f6c5c95c7c6b5012149b86f5d961142881a4"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAtendimentoAluno.java",
-    "sha256": "3ef0fbc7afe6a06777a72d923f26bf7fb07ede0f78f8fb26d0bd0803d8b86560"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleBaseAcademica.java",
-    "sha256": "2204b7754f9b5f74eeba045e5132dbf92a3062d7cf76d8f5445d017d19d51a42"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleCadastrosAcademicos.java",
-    "sha256": "09c4ac96784ef85e9ca05dc08afe3c3ba0ee5cade8e86779543ec8b662c05b38"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleConsultasAluno.java",
-    "sha256": "2e223bc954fb334a018439d8a516ded8e89f04fd7ec5bd57daef0facc337f629"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDiarioAcademico.java",
-    "sha256": "025d9c7053e5270e7efd531032d4ef277b4361b075a6159b2d3cd98498404331"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDocumentoAcademico.java",
-    "sha256": "c98d103c17efef2a5d71ce5df57c4f256821c30bf0742907169650dad70a94e1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleEquivalencia.java",
-    "sha256": "64ce0dfa713737ca02d96831ce9c5b59cbc103f44c2c11f40965be75e6eb51c7"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleGestaoAcademica.java",
-    "sha256": "25c27f242bd751b532cd06bb52eceaf691f09d3a22a54bf11ccfc2060317c132"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleHorarioAcademico.java",
-    "sha256": "54b92027ee677c134f5e749653da128dacaa3819a94337ee97120427ded3f0c1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleInscricao.java",
-    "sha256": "733c11ed3ca87a6e66b0d9e51e78f08233144d04422af444bd3950a0de2315e2"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleMatricula.java",
-    "sha256": "58574e6b5929ee46c4ea3571e51416e7af97207a061900b5ce28687fbff7c0a4"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleParametrosAcademicos.java",
-    "sha256": "5e4990654118fa52adddb97ec050ada1766e1e3c344fd02859cb383ca184b143"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanejamento.java",
-    "sha256": "3d9c4f97bdb8e91d6a72aebc389e8fc8b33ab9a66abb45d73e2917e1af085b6a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanoInstitucional.java",
-    "sha256": "c25cdfe600bb92e8b88faa32d343763ec70dd074f0f8c28d786a21c18350ac1f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProcessoAcademico.java",
-    "sha256": "f2766b79bc83ddfabaccae95aedba8871354ac9a485e044f41cf470e9117f38a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProfessoresDisciplinas.java",
-    "sha256": "70373a7298bfb33d32e71aa829430fb5642bd98f26fab82b481d124fe27e28d3"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleRelatorioAcademico.java",
-    "sha256": "f3e0d42f3548846124ea7b719cca9e84ca6982f557ff2245ff501fe61381f9bc"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleRematriculaLote.java",
-    "sha256": "74553e6a5b6d063d2ed11f8bbb78bd695f10f04b827a17aee1f82ae61f4b131a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleTransferenciaExterna.java",
-    "sha256": "f3e46cec388bf92d90d86653d693d29762749c082ddd4dccf45a8c791916df5b"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleTransferenciaInterna.java",
-    "sha256": "a91e45ddc399c1f9e82a344e130f1aae97ec8ed306f1d6dc9aa535b27aac792e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/AdministracaoAcessoAcademico.java",
-    "sha256": "6fb5c8d20057cbca40d6f22860fe403cbd370a37faf6b7f206becc8bd34ee242"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Aluno.java",
-    "sha256": "abde9771eb2b9c2ee99bd72ff5ae4c78de27d6a9d34ee26c55fbdc0cea0b3046"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/AtendimentoAluno.java",
-    "sha256": "f308b2db3728ae276ac49789c970271883aaf0cfd0a8b7e9a57ae93c921c015f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/CadastroPeriodoLetivo.java",
-    "sha256": "964614abb94ab6861243fb6996ed6d47e5528283017de457bd7fddd98ce329b3"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/CancelamentoInscricao.java",
-    "sha256": "f026e0f6bfae7872dc6d8d794a7c811d9ee41dbf9d223417f6e6b5ebc9ab4bfd"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/ConsultasAluno.java",
-    "sha256": "c705a09db58464af414d9be35b3a304b9ee369869328a44e06f618790c779f49"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Curso.java",
-    "sha256": "0a23102218ea60651d9f6a665910dca24ded14d831d94e07a6b1ffffaff7613f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/DadosAcademicos.java",
-    "sha256": "11738c20d8172d1d250976fedff0b1174beb1f624a9dc6ff753906f9585e5a0e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/DiarioAcademico.java",
-    "sha256": "84e8883ebf40aa6e918f5275875191ed2e6ae0f9827b37b0893097687daf2040"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Disciplina.java",
-    "sha256": "f67f4df5f8ca0fb303a4bbc1783ba6290c4c2aedf703646877150cf2e7f49e7c"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/DocumentoAcademico.java",
-    "sha256": "7a64b8bef9726e59d5c5581387059ed4da6f5c3790052f386b36713f9c79a4b4"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Elegibilidade.java",
-    "sha256": "07c2c93b4ba0dd2cb96913f4315a9f4cd513a66d3c3d133c047e7856093f1bb2"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Equivalencia.java",
-    "sha256": "58d1cc82f4092349370276fc9a77937d4a4a11b667d8753c6ae5501843a1fa66"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/EstruturaCurricular.java",
-    "sha256": "8dca7cbf02a17a9447968f7929f9d5522ad493dccf3e62145a8f97ddf5666850"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/EventoMatricula.java",
-    "sha256": "b613c250ca59e7df2de87f7ee25a7d1ad8b632acfed369758b806fc4ba8595cb"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/FaixaHorario.java",
-    "sha256": "89cecc55fbec94e038089162d6999fac7ad13abfbe8c91f51c72795e781a6a31"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/GestaoAcademica.java",
-    "sha256": "e3b267dba8a7b6e317a3e0adec527c58715787a5fbb0984f72444b6bf0231c40"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/HorarioAcademico.java",
-    "sha256": "f72f46ec747e88d198d1a274b0ed8407123ffeae67a02f07e5506bb0a049616e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/HorarioAula.java",
-    "sha256": "c9e269fb2d2929cffb0a832b31a4a6e61b251ddc61ceded486f272c42a767493"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Inscricao.java",
-    "sha256": "d067023b24b038aa9cbeefebacb27d83983fefa1c7691cc4070bbea574166af6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/JanelaInscricao.java",
-    "sha256": "0c438695ba90afbe400656b7005837af357503e1ee5f242c561d41ef1d69cebc"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Matricula.java",
-    "sha256": "4a3b542a05f0a5b7d9557959879f1a9f93dd2ce389175a24e9588a53491ec54d"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/ParametrosAcademicos.java",
-    "sha256": "bea8dd0757de2682fd90726cf5c8a13a2df023200075e18ba374efabd8a27991"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/PeriodoLetivo.java",
-    "sha256": "731e41cc448b867e1efc7546470a23025078646604114f079b311b77891e75e4"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Planejamento.java",
-    "sha256": "f5f6099d1ae111ff75040abcf3d0fd1b354abf8da681d84c0dad45d7b9ead74f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/PlanoInstitucional.java",
-    "sha256": "5e4584ae9a010b1c062ba144791ab84582c53e422089042986ac36d74ae514b8"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Professor.java",
-    "sha256": "9c47a74912e98dcd30fd55a05ae85b7717532abe566ba890e6b4351cd1b0ec8f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/ReferenciaAcademica.java",
-    "sha256": "9f9cd095f800b2e2541b378523b21c0c03048cb1a3effb10bd376f237e27a6ac"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RegraAlocacao.java",
-    "sha256": "6652e86eb3ae0cd4833b1b83da38981bf1da37fc2d83aed38339efb5f4c818ee"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RegraResultado.java",
-    "sha256": "e568822164f1bb01f62e0379ddc51d8710af7be0519b67a95ad6793a93622bf0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RelatorioAcademico.java",
-    "sha256": "6f2598b35a7fba71dc045c4acdc44f84d7f06ac0df106f57f4c2992b661b37ba"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RematriculaLote.java",
-    "sha256": "1710d979ee6199aa061c0b87423d86e86553b6faf348bf42f0aa6c3381a13fb5"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAdministracaoAcessoAcademico.java",
-    "sha256": "4f91fd13b765fd613b41075ea94e29f9795d4d8afbf906384f746ab4ca3559e1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAlocacao.java",
-    "sha256": "2dd35f40f50296b9986da8037ead51a02bd6dffc071dbf972abfb7f2add509e8"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAtendimentoAluno.java",
-    "sha256": "0c5b888aab90fec6ca71d450fa13b26e149ef49fa705b29c94883c1589e8c358"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioBaseAcademica.java",
-    "sha256": "0be2b245007ce1bc260a9562e06c2306caa8148363f99ef4176d8abfa2ec045f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioCadastroAcademico.java",
-    "sha256": "3fa02ceb3e531dc7f3690012e35bb28f0e89c0218a7ad600f3bbb66e45f6a25d"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioDiarioAcademico.java",
-    "sha256": "0987f7824ab89c6996a03dfdc31e4e01c33a61988cfcc09e56c662d97db53354"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioDocumentoAcademico.java",
-    "sha256": "ef3b8e233eec7548e8e2a316b3ac7badf57e64f4e3e5b0c45179cb47e839879c"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioEquivalencia.java",
-    "sha256": "1f674612f7b0d8c539195b2be28bccbde4e31f985593ebb47d29d43f7a3eb58e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioGestaoAcademica.java",
-    "sha256": "e442b055d78a254cc56451bc40c27ab4cdb78902432aec0024b3ba099b3c94bb"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioHorarioAcademico.java",
-    "sha256": "4d47c7d59cd49ee81a562712efb167bf5dc437bffc679ced4b915af045491a49"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioInscricao.java",
-    "sha256": "e245d7015939ec96a73afd31edb7f0f59ca70f2ca7f44523580aa63d4d70b8e6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioMatricula.java",
-    "sha256": "c1922701eb2a6931781b61a0f06dbc5e74e53ed1233324347350831794201159"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioParametrosAcademicos.java",
-    "sha256": "da63d7f18e4a71a54e81d88aea156433625c6978e5f2ed13edb4f74ef3c4f2a0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioPlanejamento.java",
-    "sha256": "b0b091bc8994f37ff6d3d1bc03e722fb4b0e792424b9d9405d7f9b0982744c13"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioPlanoInstitucional.java",
-    "sha256": "7e4a7a3a74a746aa458cf97130559f1a9f96b44f644ff7efcace0b932dc42149"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioProfessoresDisciplinas.java",
-    "sha256": "4a736ffc2a90b7e5d520667fbf4a3a7172235a084b0446e9a76864c54dff8700"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioRelatorioAcademico.java",
-    "sha256": "9f18a2a1f08d896c3e849169c8dc6bae3ddbe78d34c0fcaab228c12954720393"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioRematriculaLote.java",
-    "sha256": "ebec181b32752bfb532fec3396ef1a7271428e234fa05924dd3160fd1158661f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioSala.java",
-    "sha256": "137b2c0b800f8e8da86c550fc3cb2a0b3f8cf6d1a1283ddc8e386fbad98f4c52"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioTransferenciaExterna.java",
-    "sha256": "fe92cee724a2538879789706c719a63d2ea8d9de61b5ef9ef89cfe7bfb8bb7c6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioTransferenciaInterna.java",
-    "sha256": "074bca38c8acba3dd4126c519b5c71b5c0f2421089e48ee54f9143520180a873"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/RetificacaoResultado.java",
-    "sha256": "3d5951efe28ee8a05fd770535d901ef49fb27f48c8afda7b6cdab5ddc1a37500"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Sala.java",
-    "sha256": "ea9c0252fe0e34ca0a13c0f0300078874b0f1c3a08a205d9ee976a0594e8f517"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/SalaNaoEncontradaException.java",
-    "sha256": "0d423208387d44c8d0e528e1b6d78186cc5b775b8b65b7209ac10b4bdb54bf4f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/SituacaoBiblioteca.java",
-    "sha256": "fa4b143f31e47d8eef8e98d50acc45fe43bbb7efb60431e0723da5a84b40ed57"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/TempoLetivo.java",
-    "sha256": "ad265a46b8b8328875b53f43587775b2414bbc7a189eb9e82509207b9482adbb"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/TransferenciaExterna.java",
-    "sha256": "d4cd8d6fb69bc94afe78195596e9d4aaf2e776fed177e6c6253ea606f9b9ffa0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/TransferenciaInterna.java",
-    "sha256": "abbcae7367faf9f54584fef4d6c78730c7af965827de62294f5987a42302a63b"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/Turma.java",
-    "sha256": "665ac6f7efae0dd9ff8fe1cf330d6b739938ff582cee37740acc74bfdf805934"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/dominio/TurmaResumo.java",
-    "sha256": "55c68815cba688b7629f64174c83291f6e69bb3fc1af8ba8d8d0fca2d6365fa7"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/ExemploSala.java",
-    "sha256": "56fe38102b9ab0abcfbeea7be723e9758cb4cd192148d394efc76199902df4d5"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/AcessoAcademicoJdbc.java",
-    "sha256": "c3b30103cb8ac8555741a516900feafc6131f41e8969013bbdbbd06155c871d9"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/AcessoGestaoAcademicaJdbc.java",
-    "sha256": "69d795de0c288a0083ffbac1359600b83cb3c3f54acfe05bafbd80375a777045"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/ConexaoMySql.java",
-    "sha256": "7fa85961062b73f9f6eaea1035787fa40da060f660f2ee22a766b9c840f4d3aa"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/FontesRelatorioAcademicoJdbc.java",
-    "sha256": "f016dc898146aa39573ee69db00ee33d98600360269f8d13a691e0c6a268836a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/JdbcAcademico.java",
-    "sha256": "fb8bec5b7701ecb8fbd5dd33e1a663e73f8a90f3f8cce603c2bfb84f828caecc"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/ParametroPeriodoJdbc.java",
-    "sha256": "f213316eeb7f6fd200cd5fca727c223dde9ca94514f273f3fe1b2efc81e0e696"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/PersistenciaException.java",
-    "sha256": "5b2887e82e0a53d877ed0c1972ac01b047193dead244ffca0bfc5fe5787f0084"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAdministracaoAcessoAcademicoJdbc.java",
-    "sha256": "d5f2107f642cfe64e1e4b3af048efe6057d681b09ae815394c30e45d1b7e3e05"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAlocacaoJdbc.java",
-    "sha256": "1a93bde747f3724d40c12d84f054b452ea10ced3f35b47447cb29b591bf74c97"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAtendimentoAlunoJdbc.java",
-    "sha256": "140712e131cef731db0efbf8b60d33e2da3004612a86299ba099b2e0feaeaac1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioBaseAcademicaJdbc.java",
-    "sha256": "50f9fff67a403e11040fd43cc1e8f53c01d20a3c90c3377801c597d5233b591c"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioCadastroAcademicoJdbc.java",
-    "sha256": "c1319e2a1d78b22754e52d02efe610101fa455dd6197347bc71eefd0243788ec"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioCancelamentoJdbc.java",
-    "sha256": "a673ec1f3c282f5c7f890df597c2494a86ed7cefc72836cfcfd7bef243ce6f43"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioConsultasAlunoJdbc.java",
-    "sha256": "08bfbb509cf75bc3feb24a45436e1620875d60fce1f7d7bb5036e16305d006cc"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioDiarioAcademicoJdbc.java",
-    "sha256": "6e70bfedf118a097b3c7013fc023929c52a437b638738e319ff697b5a66f4416"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioDocumentoAcademicoJdbc.java",
-    "sha256": "59feae0117de744f269c3db36c4af4b83a5a82b7ea6d22abde56dbb0cbbade0e"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioEquivalenciaJdbc.java",
-    "sha256": "68c403c7883d0f453784b30a0eab149e857e30b9b777f4d3eed97f4d455458bb"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioGestaoAcademicaJdbc.java",
-    "sha256": "5e83fa7745d15cb8767dbac708c392945bff463bea2efb4e0878b59b9e98947d"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioHorarioAcademicoJdbc.java",
-    "sha256": "b16c91de0c6e0a5d220ec59f07e044ae9f741a744ea945cca1283c6628ed6554"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioInscricaoJdbc.java",
-    "sha256": "649acc9133fb6ecb8983923d1c35305fbfb2b03786c3f4b2e6d6b6d2e24be16a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioMatriculaJdbc.java",
-    "sha256": "ce73b9f8736ce7080a2e810cb7bbb5062b8d4684910503000d56e9f78e24010f"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioNavegacaoAcademicaJdbc.java",
-    "sha256": "f0d4563629c89b53c1a0b0ccbe34082f1fc5d6cc5282c1947cfd72375642a186"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioParametrosAcademicosJdbc.java",
-    "sha256": "13acb62138fb3d3107385e286e0a0381867044c710f4f3a73e8f89c5dd19286b"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPendenciaBibliotecaJdbc.java",
-    "sha256": "b27dad65875b7fe27b586cbb1728d7a41431abec63f49356a20bee51deb33446"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPlanejamentoJdbc.java",
-    "sha256": "5776cccaafa6f7ae6719856d7dc52077da55780b449a37e00df333cde2ec5a2d"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPlanoInstitucionalJdbc.java",
-    "sha256": "db0cc98b20063916df738e930ac2368d796e71011d138b7b504abacc305754e6"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioProcessoAcademicoJdbc.java",
-    "sha256": "df7ccfbb3665da38b60452f6564737b96a6999d60746a659d79510b780d47588"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioProfessoresDisciplinasJdbc.java",
-    "sha256": "017b8d17e3a250a7c4d27532bd4c56fb65bb5d4ef053b294a5e6de0b5083f0c3"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRelatorioAcademicoJdbc.java",
-    "sha256": "cb6dd77752ae94ddb3763888bfcf701cc14587db7511f556bfaac45c479d1b51"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRematriculaLoteJdbc.java",
-    "sha256": "f176d271bd39f74adf9801d71d5f128bc0f88571bdc412718e7920ff9bd7f259"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRetificacaoJdbc.java",
-    "sha256": "16ddfe22dd4783c3250e610b35037ed35840b44fc9647cec9e23c86b8bb5001b"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositoriosAcademicosAutorizados.java",
-    "sha256": "bdaf49f665d20aecae104b0735c3a940a5a1c25cf7c04b0c65cb67a3d8611779"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioSalaJdbc.java",
-    "sha256": "0fb0f7c73e741577c5bcbc6e208636b1dfe0e2dc37a5dd837d8b30b21812389d"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioTransferenciaExternaJdbc.java",
-    "sha256": "dd2a21977a60786027fdde16823e8433ddaf5def36d44e859a00967ed7338280"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioTransferenciaInternaJdbc.java",
-    "sha256": "18b52e3f68ad3c1e8b688e82dee2764a742170cca74c62ccab626be25801a259"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/SegurancaJdbc.java",
-    "sha256": "0ac4aa4d3a154d80a0e3ff72c1c45334e7b07e3b5ceca6b68255ff6d3da9ab17"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/persistencia/TransacaoJdbc.java",
-    "sha256": "db5240e1098637633ea39b646236802552b24d252ddc03350971b5a9c2f7ec42"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/ScoaAplicacao.java",
-    "sha256": "65e31ccb631dac8658a570e9a5c3256164b263400bad089793c965501a22e2c0"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/AcoesAcademicasWeb.java",
-    "sha256": "d490f4346ff5e8f4a295c0b628fb9d0f754ca275cc58b65ef5d1bcdb3723d608"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/AcoesAlunoDocenteWeb.java",
-    "sha256": "a8b6711ca3bff185b48437699a34cd23008d5e130855072da5f7e47c20044293"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/AcoesGestaoAdministracaoWeb.java",
-    "sha256": "458d13613e6874b61ebec2f17323af04bdf752853c503bf0c381bc565e3296c1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/AcoesSecretariaWeb.java",
-    "sha256": "a52792dc7aa762bea2927caf18e4bd53d223b47a3b250638f0530de13bfacab1"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/FormularioWeb.java",
-    "sha256": "ab1212ad08c081dfcb250f7e35bcff5002981bfc19bd789b0a11cbbf2d73b539"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/HtmlAcademico.java",
-    "sha256": "a93c319b63b393edd77793802a5131c554d1c2b37d9017cea4af90bfd12ca11a"
-  },
-  {
-    "path": "src/main/java/br/edu/cefetmg/scoa/web/PortalAcademico.java",
-    "sha256": "d1b2bfb86caa121f1aeefe5426e117436795637df825112699f9814baf41ffe1"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/aplicacao/ExportadorRelatorioAcademicoTest.java",
-    "sha256": "1356333a1cbd7cf20b1facb8df23c6dbe6e00ecac194f1d7d3d2da825e9b5f91"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/aplicacao/ServicoSalaTest.java",
-    "sha256": "ea91ca922a297f9e1389669fdbb6d66c7a1a7cf13e8a39a1e3c3a30d199da73e"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAtendimentoAlunoTest.java",
-    "sha256": "f5db4e4e4952b96eea343c9989ebb6ef714349f7fd4bc6c2b2a6148e97f582bb"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleConsultasAlunoTest.java",
-    "sha256": "2f56572181637bc0de49a29b65b5b3583715fadd435b0fa913a8fdd07fe860af"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDiarioAcademicoTest.java",
-    "sha256": "b0bdfc016c23eb3191745e1bb8f9d247ad42e422de98e16cdf1777826c9333e0"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanoInstitucionalTest.java",
-    "sha256": "c6c18f090bc718add15539219ad22f136216500a4f7673082cdeef5b95f7cccd"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProcessoAcademicoTest.java",
-    "sha256": "e028a6a0c19b0bef807ffaf3af356cc0cca8f93d09582166e22c015f1a6ecc9b"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/AdministracaoAcessoAcademicoTest.java",
-    "sha256": "755403a71e9af5a8f6666840d7706172099b82b6e9807f295d96d8a8664a25e1"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/AlocacaoTest.java",
-    "sha256": "8d03bd559c0b7c3f3d884b6e34552ddbe06c2ee56ba8f165c4dc9ce4ceee95e7"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/AtendimentoAlunoTest.java",
-    "sha256": "b386ec5ae114a07cc514fb72d771f66f9279eb973e6687a02efeee7fd917b4b1"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/BaseAcademicaTest.java",
-    "sha256": "68e41c45a73a5094ca1855f99dd650da41e0c6173e29fd9f19c231e159b24e06"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/CadastroAcademicoTest.java",
-    "sha256": "f65979b48db4c5db5a0b8105704216dd8a5b15ec3b5b5588035a42d35d6e3bea"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/DiarioAcademicoTest.java",
-    "sha256": "59904274632067d95d9578c1ba214d088bfe9c840d333801a8324b6eec7ce97e"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/DocumentoAcademicoTest.java",
-    "sha256": "3ea70948fb455796debaffdb50eca17941dac1be22e331bfe4136da26afc354c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/EquivalenciaTest.java",
-    "sha256": "f04bac8c3171335bab0fd5f5c69a3f6df33e17d5b495708c2edb0635a631f3e5"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/GestaoAcademicaTest.java",
-    "sha256": "d96e5340b021e0fabe7fbbfc8235163c5976d1b77d81f47aa5e6b1681435a49a"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/HorarioAcademicoTest.java",
-    "sha256": "2ba5577ada588d3f55538cc49095edeefaa69900472b96ece9f60ac0d1687d28"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/InscricaoTest.java",
-    "sha256": "ea100d8019b9cfadc7fd65a6cbf5c0a1981e10fad2ff4eb5a71890cd1200f31d"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/MatriculaTest.java",
-    "sha256": "6b314f59083f0535af8a89224a2851310c80ec58baf395dbe2f466336c577415"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/ParametrosAcademicosTest.java",
-    "sha256": "0a9f2cac13ab42a06e62d6349f74a7be4136530bcd90127febbce8dd654b306e"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/PlanejamentoTest.java",
-    "sha256": "6ba5a4bc14930bdfcc1ba3e62e75e285393ae19e2adcbbfa186485ffeccc20b2"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/PlanoInstitucionalTest.java",
-    "sha256": "96a69d8815077387af6670cced7f989a5df18a8bd6261ac473ace7a63d39c3f9"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/ProfessoresDisciplinasTest.java",
-    "sha256": "ceea3cac4fe9059ce237a279961715e275210eaf89233cf3909380e521e7cf1c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/RelatorioAcademicoTest.java",
-    "sha256": "ba9c5cd8907f16bdfd93fd8f49198d5a63114332e107380d3c7de18afb1a7b2c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/RematriculaLoteTest.java",
-    "sha256": "171bc1f79ff03e534b250c56a3c66dc9c383a89cff4c744ca59be344e9b7db31"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/SalaTest.java",
-    "sha256": "605d0b3110faa681323871f3a6f64abb06e9ae6835ac046fb12232ced38fce41"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/SegurancaTest.java",
-    "sha256": "d1ed540efa6a12abfe704eeeea95ca089f52f1986ddf967ca0480b39fe8e8d86"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/TempoLetivoTest.java",
-    "sha256": "bf0e07955f959013ca5f108c75a751f42bf5158d5350486be0da018a5101daf9"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/dominio/TransferenciaExternaTest.java",
-    "sha256": "25f5d5bbd8c501a99b4b447ec529772727586a7cf0e27f8ffc69fd675ca2e03f"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AcessoAcademicoJdbcIT.java",
-    "sha256": "59fe1e2f9be30c44fa505a2ef09a2a0092e88e1584cea4df7049be5de4c92122"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AcessoTeste.java",
-    "sha256": "c90e246155e4027d935ae7c860feb174a2445762eac510d784e4d8c07f15416c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AdministracaoAcessoAcademicoJdbcIT.java",
-    "sha256": "e6908a59a4cf874cec018f85ab365208aeb1e54f0ed0ae6fdcffd3210622da35"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AjustesAcademicosJdbcIT.java",
-    "sha256": "8c7f925c8b8fecb30362584ddada2b7e89ab4a834c25aece387a839cbd74e4d7"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AlocacaoJdbcIT.java",
-    "sha256": "7896b557cf9b5569494a63c9e3ec0d3696b401ae446e91cc824003742baed90c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/ApoioJdbc.java",
-    "sha256": "1209060609385ed6fbe80efa56cd2acd6a7fafbcb8effc63e3b5535adc9640f8"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/AtendimentoAlunoJdbcIT.java",
-    "sha256": "7f3cdd2f6a97338a35438a15e2bfff6a213b82e8b00bf3276d72b9237b42426f"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/BaseAcademicaJdbcIT.java",
-    "sha256": "b3b75be7884adfbfc06dadf189fbf0abb646e618bd56336ed4f94af76dab7f50"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/CadastroAcademicoJdbcIT.java",
-    "sha256": "7922bf7f1a8827ce225485c74991e500099629378952a2bcd7b5d6a3f25e5af5"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/CenarioAcademicoTeste.java",
-    "sha256": "76c9c938496480eed910815f17debf493c204845a027263c24517508f3cd6ec7"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/ConsultasAlunoJdbcIT.java",
-    "sha256": "73d1c556c7a88d35a4adcbc04921d7f5e55af14f6f8970ec37d519c844438bde"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/DiarioAcademicoJdbcIT.java",
-    "sha256": "83d54269600d1fffbb55af05bad603e119cbfb25079e558b8e13590ebc5034aa"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/DocumentoAcademicoJdbcIT.java",
-    "sha256": "357bc70af7148c4adb6fda8f1446d064d649f065126cadce5544e64ac5b12223"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/EquivalenciaJdbcIT.java",
-    "sha256": "69f527247cdf861391918084c4369d8b6c8fce3c21895169782b1729d779a586"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/GestaoAcademicaJdbcIT.java",
-    "sha256": "596c205c88027fcf5c7ec6305d819282bedaace65a31b8f07a0859254038700d"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/HorarioAcademicoJdbcIT.java",
-    "sha256": "fc68d389b7e2494abfc178878e91628a731324f0392b6f74f634fff43f68ba65"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/InscricaoJdbcIT.java",
-    "sha256": "a2627153ca3857353c715795884c4fc441b775c883ff54c493595cb78665043e"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/MatriculaJdbcIT.java",
-    "sha256": "9bb9be4d53cd4a19b1de503ee35ccddd2ebe9a94a3faee9381fcf8235b196bed"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/ParametrosAcademicosJdbcIT.java",
-    "sha256": "098a7d41e4190a1207a19f696887d355d68f2c5de978fb25034351e0b3cf6631"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/PlanejamentoJdbcIT.java",
-    "sha256": "d9ca5aa07f348b4ce50a98915e2b53c89f61c48f69859e06a01fea4222433330"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/PlanoInstitucionalJdbcIT.java",
-    "sha256": "18326f646f74bed163e5c04d1f96cc8769ffa92132d4fd0e7c18b0ff0afeeb1b"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/PortalAcademicoJdbcIT.java",
-    "sha256": "9708ee15ac007fc46be9133701fff8218e856919f21e5514a6640000928182b4"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/PortalSessoesJdbcIT.java",
-    "sha256": "09449d82c8b297fcd871684f3ac229d11af6aaa4451db23bbc9f943bf360c05a"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/ProcessoAcademicoJdbcIT.java",
-    "sha256": "545868f27bfa877ae5063f7cbe77fd8fdad1d15520b7cf40fabe5822594bc8a1"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/ProfessoresDisciplinasJdbcIT.java",
-    "sha256": "f2161bc61224d31bead78341f7b0d28456c30afe68fa36edd61ace3792de5732"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/RelatorioAcademicoJdbcIT.java",
-    "sha256": "76b667786d0e25a02928e6f36690e0283405bac86019e77cf706f3c7fe0c4fdf"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/RematriculaLoteJdbcIT.java",
-    "sha256": "cc85568f16889169349ad226edc41144f69987a0fe5c34af12bba198ff9e231c"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/SalaJdbcIT.java",
-    "sha256": "2e2fa949e514e8cd80bbe140444bb9b5814a4293b4dab2572870d17db1e0b248"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/SegurancaAcademicaJdbcIT.java",
-    "sha256": "580337cec5b62ba07eaf78824f9bbdf5aadf1a4db83b878965655a0f77459f87"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/TransferenciaExternaJdbcIT.java",
-    "sha256": "d0f5677db72ee4fcdb43300ae374d09923381f8b7a2662500940a3d557df3f2a"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/persistencia/TransferenciaInternaJdbcIT.java",
-    "sha256": "08d5af7c6a4cd4483b469458f6dd075649951206d0a59b4354fe96d1469e5652"
-  },
-  {
-    "path": "src/test/java/br/edu/cefetmg/scoa/web/ApresentacaoWebTest.java",
-    "sha256": "9e77a94e2f9f30b163091b0f4f7f14622990064208e54d337d96607184a36ab7"
-  }
-]
+{
+  "pom.xml": "e56fba8fda2c025b716cd4aeed2952b52784b51f7cdb602a5a8b274642cf8b21",
+  "src/main/java/br/edu/cefetmg/scoa/ExemploSala.java": "56fe38102b9ab0abcfbeea7be723e9758cb4cd192148d394efc76199902df4d5",
+  "src/main/java/br/edu/cefetmg/scoa/ScoaAplicacao.java": "65e31ccb631dac8658a570e9a5c3256164b263400bad089793c965501a22e2c0",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/CodecRelatorioAcademico.java": "ce3010a771cfec922dd9eec71905cc86f66bb89af79740db5e7fed7805bfe76c",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ExportadorRelatorioAcademico.java": "501161c20cfc126f943c161dab4309e6d1ba90f4788563543038f6f97787ab44",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAdministracaoAcessoAcademico.java": "091fb5647326471c7e3aa465abe29c3a8e27f29949aaee657bdac6a55b73373f",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAlocacao.java": "ecfb0653258106abdcae317a75e8dbac32a0318c1b7f4392507084747f317b95",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoAtendimentoAluno.java": "b461fdf5303c69e5e30fb81bc47a78a1ae6adeaf47f8a3758c9da6f9d803eb98",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoBaseAcademica.java": "3c569c7937f894a6f93cf437a92a295665784fbc6c79d4d59394d03826467d22",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoCadastroAcademico.java": "e974f18a256a514444d4f8bf44803d9ac262c8bc5286211c24a44a4d212501df",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoConsultaProcessosAcademicos.java": "cda30508f3c0bb652eff8e15b33a0a5a5060a576cc9bb60aa60ebf338d4909d6",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoDiarioAcademico.java": "3773b89db8c2056a3e36591b58f5e58d15792a1a6463cb8ef6afbaffcf9b55e0",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoDocumentoAcademico.java": "ea95bdb226ce2b0254797c0382f18df2e999aba3feced60ff68c16c3d2b7f851",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoEquivalencia.java": "b357ae6ca3e07f5e5af4485118bb9a707993c64140cd7327db6629a063a8e4d6",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoGestaoAcademica.java": "39bc48662e2598528146628e15e41bbda7c1be5c6a5f1f59986c1168823138c4",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoHorarioAcademico.java": "dc01b62fa80bbe628e382f95cb51c90bbe7be9d3bc4fed3ecf685b4dc681f409",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoInscricao.java": "aa6754efcedd24927b43cc226c06445106e16b7febf94cd5506b8d414ffcf599",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoMatricula.java": "845dd32d8bb2bbf9bfccd334f67666335d1f1985aa97eba6d3f45bf1a17e0863",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoParametrosAcademicos.java": "feb8a451ea2ac8c3862a7a4689964ca5473650a06c4aadfdfad60d08a8b4f169",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoPlanejamento.java": "4ace79c429ab2b0d746dcd6332423242bd6fadf098a7027c4effaf2a2302b7ea",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoPlanoInstitucional.java": "690c1dfd890323d5553e10f0f2083519dd3ad2067fa1796ddaee397b22390abc",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoProfessoresDisciplinas.java": "4f9fdfddc45c836f6000c65e85a40519521f31a3720b4526ce3c72d56282d150",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoRelatorioAcademico.java": "dcd62392a750f7f5b892b7b6df4858cfb747d5367f63291711b672648b35dcd1",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoRematriculaLote.java": "e12f73bac5f19b819563fe7693efee676aadab66701b9fe7ff724d2d4186113a",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoSala.java": "67a5d37f245d14416aa43d6922468f1401984cd23e9c01bb54ee60c297a62ca0",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoTransferenciaExterna.java": "b6455fbad35360a438b17c704e07c95aa9ff905f33ce6e30ba0f0e087e9ca337",
+  "src/main/java/br/edu/cefetmg/scoa/aplicacao/ServicoTransferenciaInterna.java": "ec302c406e3b59f994efafdd04e9e834d3e49420ff6a3c64f599d3e3ab2bd52e",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAdministracaoAcessoAcademico.java": "e60d490343cc5eb2df52de2b6488b293876c1f9459a9ad77c3246a4206a937b2",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAjustesAcademicos.java": "db5425c81358adc99179cd9b6825f6c5c95c7c6b5012149b86f5d961142881a4",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAtendimentoAluno.java": "3ef0fbc7afe6a06777a72d923f26bf7fb07ede0f78f8fb26d0bd0803d8b86560",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleBaseAcademica.java": "2204b7754f9b5f74eeba045e5132dbf92a3062d7cf76d8f5445d017d19d51a42",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleCadastrosAcademicos.java": "09c4ac96784ef85e9ca05dc08afe3c3ba0ee5cade8e86779543ec8b662c05b38",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleConsultasAluno.java": "2e223bc954fb334a018439d8a516ded8e89f04fd7ec5bd57daef0facc337f629",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDiarioAcademico.java": "025d9c7053e5270e7efd531032d4ef277b4361b075a6159b2d3cd98498404331",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDocumentoAcademico.java": "c98d103c17efef2a5d71ce5df57c4f256821c30bf0742907169650dad70a94e1",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleEquivalencia.java": "64ce0dfa713737ca02d96831ce9c5b59cbc103f44c2c11f40965be75e6eb51c7",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleGestaoAcademica.java": "25c27f242bd751b532cd06bb52eceaf691f09d3a22a54bf11ccfc2060317c132",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleHorarioAcademico.java": "54b92027ee677c134f5e749653da128dacaa3819a94337ee97120427ded3f0c1",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleInscricao.java": "733c11ed3ca87a6e66b0d9e51e78f08233144d04422af444bd3950a0de2315e2",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleMatricula.java": "58574e6b5929ee46c4ea3571e51416e7af97207a061900b5ce28687fbff7c0a4",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleParametrosAcademicos.java": "5e4990654118fa52adddb97ec050ada1766e1e3c344fd02859cb383ca184b143",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanejamento.java": "3d9c4f97bdb8e91d6a72aebc389e8fc8b33ab9a66abb45d73e2917e1af085b6a",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanoInstitucional.java": "c25cdfe600bb92e8b88faa32d343763ec70dd074f0f8c28d786a21c18350ac1f",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProcessoAcademico.java": "f2766b79bc83ddfabaccae95aedba8871354ac9a485e044f41cf470e9117f38a",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProfessoresDisciplinas.java": "70373a7298bfb33d32e71aa829430fb5642bd98f26fab82b481d124fe27e28d3",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleRelatorioAcademico.java": "f3e0d42f3548846124ea7b719cca9e84ca6982f557ff2245ff501fe61381f9bc",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleRematriculaLote.java": "74553e6a5b6d063d2ed11f8bbb78bd695f10f04b827a17aee1f82ae61f4b131a",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleTransferenciaExterna.java": "f3e46cec388bf92d90d86653d693d29762749c082ddd4dccf45a8c791916df5b",
+  "src/main/java/br/edu/cefetmg/scoa/apresentacao/ConsoleTransferenciaInterna.java": "a91e45ddc399c1f9e82a344e130f1aae97ec8ed306f1d6dc9aa535b27aac792e",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/AdministracaoAcessoAcademico.java": "6fb5c8d20057cbca40d6f22860fe403cbd370a37faf6b7f206becc8bd34ee242",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Aluno.java": "abde9771eb2b9c2ee99bd72ff5ae4c78de27d6a9d34ee26c55fbdc0cea0b3046",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/AtendimentoAluno.java": "f308b2db3728ae276ac49789c970271883aaf0cfd0a8b7e9a57ae93c921c015f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/CadastroPeriodoLetivo.java": "964614abb94ab6861243fb6996ed6d47e5528283017de457bd7fddd98ce329b3",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/CancelamentoInscricao.java": "f026e0f6bfae7872dc6d8d794a7c811d9ee41dbf9d223417f6e6b5ebc9ab4bfd",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/ConsultasAluno.java": "c705a09db58464af414d9be35b3a304b9ee369869328a44e06f618790c779f49",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Curso.java": "0a23102218ea60651d9f6a665910dca24ded14d831d94e07a6b1ffffaff7613f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/DadosAcademicos.java": "11738c20d8172d1d250976fedff0b1174beb1f624a9dc6ff753906f9585e5a0e",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/DiarioAcademico.java": "84e8883ebf40aa6e918f5275875191ed2e6ae0f9827b37b0893097687daf2040",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Disciplina.java": "f67f4df5f8ca0fb303a4bbc1783ba6290c4c2aedf703646877150cf2e7f49e7c",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/DocumentoAcademico.java": "7a64b8bef9726e59d5c5581387059ed4da6f5c3790052f386b36713f9c79a4b4",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Elegibilidade.java": "07c2c93b4ba0dd2cb96913f4315a9f4cd513a66d3c3d133c047e7856093f1bb2",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Equivalencia.java": "58d1cc82f4092349370276fc9a77937d4a4a11b667d8753c6ae5501843a1fa66",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/EstruturaCurricular.java": "8dca7cbf02a17a9447968f7929f9d5522ad493dccf3e62145a8f97ddf5666850",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/EventoMatricula.java": "b613c250ca59e7df2de87f7ee25a7d1ad8b632acfed369758b806fc4ba8595cb",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/FaixaHorario.java": "89cecc55fbec94e038089162d6999fac7ad13abfbe8c91f51c72795e781a6a31",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/GestaoAcademica.java": "e3b267dba8a7b6e317a3e0adec527c58715787a5fbb0984f72444b6bf0231c40",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/HorarioAcademico.java": "f72f46ec747e88d198d1a274b0ed8407123ffeae67a02f07e5506bb0a049616e",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/HorarioAula.java": "c9e269fb2d2929cffb0a832b31a4a6e61b251ddc61ceded486f272c42a767493",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Inscricao.java": "d067023b24b038aa9cbeefebacb27d83983fefa1c7691cc4070bbea574166af6",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/JanelaInscricao.java": "0c438695ba90afbe400656b7005837af357503e1ee5f242c561d41ef1d69cebc",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Matricula.java": "4a3b542a05f0a5b7d9557959879f1a9f93dd2ce389175a24e9588a53491ec54d",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/ParametrosAcademicos.java": "bea8dd0757de2682fd90726cf5c8a13a2df023200075e18ba374efabd8a27991",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/PeriodoLetivo.java": "731e41cc448b867e1efc7546470a23025078646604114f079b311b77891e75e4",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Planejamento.java": "f5f6099d1ae111ff75040abcf3d0fd1b354abf8da681d84c0dad45d7b9ead74f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/PlanoInstitucional.java": "5e4584ae9a010b1c062ba144791ab84582c53e422089042986ac36d74ae514b8",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Professor.java": "9c47a74912e98dcd30fd55a05ae85b7717532abe566ba890e6b4351cd1b0ec8f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/ReferenciaAcademica.java": "9f9cd095f800b2e2541b378523b21c0c03048cb1a3effb10bd376f237e27a6ac",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RegraAlocacao.java": "6652e86eb3ae0cd4833b1b83da38981bf1da37fc2d83aed38339efb5f4c818ee",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RegraResultado.java": "e568822164f1bb01f62e0379ddc51d8710af7be0519b67a95ad6793a93622bf0",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RelatorioAcademico.java": "6f2598b35a7fba71dc045c4acdc44f84d7f06ac0df106f57f4c2992b661b37ba",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RematriculaLote.java": "1710d979ee6199aa061c0b87423d86e86553b6faf348bf42f0aa6c3381a13fb5",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAdministracaoAcessoAcademico.java": "4f91fd13b765fd613b41075ea94e29f9795d4d8afbf906384f746ab4ca3559e1",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAlocacao.java": "2dd35f40f50296b9986da8037ead51a02bd6dffc071dbf972abfb7f2add509e8",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioAtendimentoAluno.java": "0c5b888aab90fec6ca71d450fa13b26e149ef49fa705b29c94883c1589e8c358",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioBaseAcademica.java": "0be2b245007ce1bc260a9562e06c2306caa8148363f99ef4176d8abfa2ec045f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioCadastroAcademico.java": "3fa02ceb3e531dc7f3690012e35bb28f0e89c0218a7ad600f3bbb66e45f6a25d",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioDiarioAcademico.java": "0987f7824ab89c6996a03dfdc31e4e01c33a61988cfcc09e56c662d97db53354",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioDocumentoAcademico.java": "ef3b8e233eec7548e8e2a316b3ac7badf57e64f4e3e5b0c45179cb47e839879c",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioEquivalencia.java": "1f674612f7b0d8c539195b2be28bccbde4e31f985593ebb47d29d43f7a3eb58e",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioGestaoAcademica.java": "e442b055d78a254cc56451bc40c27ab4cdb78902432aec0024b3ba099b3c94bb",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioHorarioAcademico.java": "4d47c7d59cd49ee81a562712efb167bf5dc437bffc679ced4b915af045491a49",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioInscricao.java": "e245d7015939ec96a73afd31edb7f0f59ca70f2ca7f44523580aa63d4d70b8e6",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioMatricula.java": "c1922701eb2a6931781b61a0f06dbc5e74e53ed1233324347350831794201159",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioParametrosAcademicos.java": "da63d7f18e4a71a54e81d88aea156433625c6978e5f2ed13edb4f74ef3c4f2a0",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioPlanejamento.java": "b0b091bc8994f37ff6d3d1bc03e722fb4b0e792424b9d9405d7f9b0982744c13",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioPlanoInstitucional.java": "7e4a7a3a74a746aa458cf97130559f1a9f96b44f644ff7efcace0b932dc42149",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioProfessoresDisciplinas.java": "4a736ffc2a90b7e5d520667fbf4a3a7172235a084b0446e9a76864c54dff8700",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioRelatorioAcademico.java": "9f18a2a1f08d896c3e849169c8dc6bae3ddbe78d34c0fcaab228c12954720393",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioRematriculaLote.java": "ebec181b32752bfb532fec3396ef1a7271428e234fa05924dd3160fd1158661f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioSala.java": "137b2c0b800f8e8da86c550fc3cb2a0b3f8cf6d1a1283ddc8e386fbad98f4c52",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioTransferenciaExterna.java": "fe92cee724a2538879789706c719a63d2ea8d9de61b5ef9ef89cfe7bfb8bb7c6",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RepositorioTransferenciaInterna.java": "074bca38c8acba3dd4126c519b5c71b5c0f2421089e48ee54f9143520180a873",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/RetificacaoResultado.java": "3d5951efe28ee8a05fd770535d901ef49fb27f48c8afda7b6cdab5ddc1a37500",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Sala.java": "ea9c0252fe0e34ca0a13c0f0300078874b0f1c3a08a205d9ee976a0594e8f517",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/SalaNaoEncontradaException.java": "0d423208387d44c8d0e528e1b6d78186cc5b775b8b65b7209ac10b4bdb54bf4f",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/SituacaoBiblioteca.java": "fa4b143f31e47d8eef8e98d50acc45fe43bbb7efb60431e0723da5a84b40ed57",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/TempoLetivo.java": "ad265a46b8b8328875b53f43587775b2414bbc7a189eb9e82509207b9482adbb",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/TransferenciaExterna.java": "d4cd8d6fb69bc94afe78195596e9d4aaf2e776fed177e6c6253ea606f9b9ffa0",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/TransferenciaInterna.java": "abbcae7367faf9f54584fef4d6c78730c7af965827de62294f5987a42302a63b",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/Turma.java": "665ac6f7efae0dd9ff8fe1cf330d6b739938ff582cee37740acc74bfdf805934",
+  "src/main/java/br/edu/cefetmg/scoa/dominio/TurmaResumo.java": "55c68815cba688b7629f64174c83291f6e69bb3fc1af8ba8d8d0fca2d6365fa7",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/AcessoAcademicoJdbc.java": "c3b30103cb8ac8555741a516900feafc6131f41e8969013bbdbbd06155c871d9",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/AcessoGestaoAcademicaJdbc.java": "69d795de0c288a0083ffbac1359600b83cb3c3f54acfe05bafbd80375a777045",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/ConexaoMySql.java": "7fa85961062b73f9f6eaea1035787fa40da060f660f2ee22a766b9c840f4d3aa",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/FontesRelatorioAcademicoJdbc.java": "f016dc898146aa39573ee69db00ee33d98600360269f8d13a691e0c6a268836a",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/JdbcAcademico.java": "fb8bec5b7701ecb8fbd5dd33e1a663e73f8a90f3f8cce603c2bfb84f828caecc",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/ParametroPeriodoJdbc.java": "f213316eeb7f6fd200cd5fca727c223dde9ca94514f273f3fe1b2efc81e0e696",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/PersistenciaException.java": "5b2887e82e0a53d877ed0c1972ac01b047193dead244ffca0bfc5fe5787f0084",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAdministracaoAcessoAcademicoJdbc.java": "d5f2107f642cfe64e1e4b3af048efe6057d681b09ae815394c30e45d1b7e3e05",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAlocacaoJdbc.java": "1a93bde747f3724d40c12d84f054b452ea10ced3f35b47447cb29b591bf74c97",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioAtendimentoAlunoJdbc.java": "140712e131cef731db0efbf8b60d33e2da3004612a86299ba099b2e0feaeaac1",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioBaseAcademicaJdbc.java": "50f9fff67a403e11040fd43cc1e8f53c01d20a3c90c3377801c597d5233b591c",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioCadastroAcademicoJdbc.java": "c1319e2a1d78b22754e52d02efe610101fa455dd6197347bc71eefd0243788ec",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioCancelamentoJdbc.java": "a673ec1f3c282f5c7f890df597c2494a86ed7cefc72836cfcfd7bef243ce6f43",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioConsultasAlunoJdbc.java": "08bfbb509cf75bc3feb24a45436e1620875d60fce1f7d7bb5036e16305d006cc",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioDiarioAcademicoJdbc.java": "6e70bfedf118a097b3c7013fc023929c52a437b638738e319ff697b5a66f4416",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioDocumentoAcademicoJdbc.java": "59feae0117de744f269c3db36c4af4b83a5a82b7ea6d22abde56dbb0cbbade0e",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioEquivalenciaJdbc.java": "68c403c7883d0f453784b30a0eab149e857e30b9b777f4d3eed97f4d455458bb",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioGestaoAcademicaJdbc.java": "5e83fa7745d15cb8767dbac708c392945bff463bea2efb4e0878b59b9e98947d",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioHorarioAcademicoJdbc.java": "b16c91de0c6e0a5d220ec59f07e044ae9f741a744ea945cca1283c6628ed6554",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioInscricaoJdbc.java": "649acc9133fb6ecb8983923d1c35305fbfb2b03786c3f4b2e6d6b6d2e24be16a",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioMatriculaJdbc.java": "ce73b9f8736ce7080a2e810cb7bbb5062b8d4684910503000d56e9f78e24010f",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioNavegacaoAcademicaJdbc.java": "f0d4563629c89b53c1a0b0ccbe34082f1fc5d6cc5282c1947cfd72375642a186",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioParametrosAcademicosJdbc.java": "13acb62138fb3d3107385e286e0a0381867044c710f4f3a73e8f89c5dd19286b",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPendenciaBibliotecaJdbc.java": "b27dad65875b7fe27b586cbb1728d7a41431abec63f49356a20bee51deb33446",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPlanejamentoJdbc.java": "5776cccaafa6f7ae6719856d7dc52077da55780b449a37e00df333cde2ec5a2d",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioPlanoInstitucionalJdbc.java": "db0cc98b20063916df738e930ac2368d796e71011d138b7b504abacc305754e6",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioProcessoAcademicoJdbc.java": "df7ccfbb3665da38b60452f6564737b96a6999d60746a659d79510b780d47588",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioProfessoresDisciplinasJdbc.java": "017b8d17e3a250a7c4d27532bd4c56fb65bb5d4ef053b294a5e6de0b5083f0c3",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRelatorioAcademicoJdbc.java": "cb6dd77752ae94ddb3763888bfcf701cc14587db7511f556bfaac45c479d1b51",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRematriculaLoteJdbc.java": "f176d271bd39f74adf9801d71d5f128bc0f88571bdc412718e7920ff9bd7f259",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioRetificacaoJdbc.java": "16ddfe22dd4783c3250e610b35037ed35840b44fc9647cec9e23c86b8bb5001b",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositoriosAcademicosAutorizados.java": "bdaf49f665d20aecae104b0735c3a940a5a1c25cf7c04b0c65cb67a3d8611779",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioSalaJdbc.java": "0fb0f7c73e741577c5bcbc6e208636b1dfe0e2dc37a5dd837d8b30b21812389d",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioTransferenciaExternaJdbc.java": "dd2a21977a60786027fdde16823e8433ddaf5def36d44e859a00967ed7338280",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/RepositorioTransferenciaInternaJdbc.java": "18b52e3f68ad3c1e8b688e82dee2764a742170cca74c62ccab626be25801a259",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/SegurancaJdbc.java": "0ac4aa4d3a154d80a0e3ff72c1c45334e7b07e3b5ceca6b68255ff6d3da9ab17",
+  "src/main/java/br/edu/cefetmg/scoa/persistencia/TransacaoJdbc.java": "db5240e1098637633ea39b646236802552b24d252ddc03350971b5a9c2f7ec42",
+  "src/main/java/br/edu/cefetmg/scoa/web/AcoesAcademicasWeb.java": "d490f4346ff5e8f4a295c0b628fb9d0f754ca275cc58b65ef5d1bcdb3723d608",
+  "src/main/java/br/edu/cefetmg/scoa/web/AcoesAlunoDocenteWeb.java": "173a519ef5dff348376de814be1fc0a902f9a74c697b75539029c1104f9f20c6",
+  "src/main/java/br/edu/cefetmg/scoa/web/AcoesGestaoAdministracaoWeb.java": "458d13613e6874b61ebec2f17323af04bdf752853c503bf0c381bc565e3296c1",
+  "src/main/java/br/edu/cefetmg/scoa/web/AcoesSecretariaWeb.java": "a52792dc7aa762bea2927caf18e4bd53d223b47a3b250638f0530de13bfacab1",
+  "src/main/java/br/edu/cefetmg/scoa/web/FormularioWeb.java": "ab1212ad08c081dfcb250f7e35bcff5002981bfc19bd789b0a11cbbf2d73b539",
+  "src/main/java/br/edu/cefetmg/scoa/web/HtmlAcademico.java": "a93c319b63b393edd77793802a5131c554d1c2b37d9017cea4af90bfd12ca11a",
+  "src/main/java/br/edu/cefetmg/scoa/web/PortalAcademico.java": "446210b00e592f6ebb30a0da6ad62a7751059afcec011fa8b0a158fcfaa19934",
+  "src/test/java/br/edu/cefetmg/scoa/aplicacao/ExportadorRelatorioAcademicoTest.java": "1356333a1cbd7cf20b1facb8df23c6dbe6e00ecac194f1d7d3d2da825e9b5f91",
+  "src/test/java/br/edu/cefetmg/scoa/aplicacao/ServicoSalaTest.java": "ea91ca922a297f9e1389669fdbb6d66c7a1a7cf13e8a39a1e3c3a30d199da73e",
+  "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleAtendimentoAlunoTest.java": "f5db4e4e4952b96eea343c9989ebb6ef714349f7fd4bc6c2b2a6148e97f582bb",
+  "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleConsultasAlunoTest.java": "2f56572181637bc0de49a29b65b5b3583715fadd435b0fa913a8fdd07fe860af",
+  "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleDiarioAcademicoTest.java": "b0bdfc016c23eb3191745e1bb8f9d247ad42e422de98e16cdf1777826c9333e0",
+  "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsolePlanoInstitucionalTest.java": "c6c18f090bc718add15539219ad22f136216500a4f7673082cdeef5b95f7cccd",
+  "src/test/java/br/edu/cefetmg/scoa/apresentacao/ConsoleProcessoAcademicoTest.java": "e028a6a0c19b0bef807ffaf3af356cc0cca8f93d09582166e22c015f1a6ecc9b",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/AdministracaoAcessoAcademicoTest.java": "755403a71e9af5a8f6666840d7706172099b82b6e9807f295d96d8a8664a25e1",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/AlocacaoTest.java": "8d03bd559c0b7c3f3d884b6e34552ddbe06c2ee56ba8f165c4dc9ce4ceee95e7",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/AtendimentoAlunoTest.java": "b386ec5ae114a07cc514fb72d771f66f9279eb973e6687a02efeee7fd917b4b1",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/BaseAcademicaTest.java": "68e41c45a73a5094ca1855f99dd650da41e0c6173e29fd9f19c231e159b24e06",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/CadastroAcademicoTest.java": "f65979b48db4c5db5a0b8105704216dd8a5b15ec3b5b5588035a42d35d6e3bea",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/DiarioAcademicoTest.java": "59904274632067d95d9578c1ba214d088bfe9c840d333801a8324b6eec7ce97e",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/DocumentoAcademicoTest.java": "3ea70948fb455796debaffdb50eca17941dac1be22e331bfe4136da26afc354c",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/EquivalenciaTest.java": "f04bac8c3171335bab0fd5f5c69a3f6df33e17d5b495708c2edb0635a631f3e5",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/GestaoAcademicaTest.java": "d96e5340b021e0fabe7fbbfc8235163c5976d1b77d81f47aa5e6b1681435a49a",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/HorarioAcademicoTest.java": "2ba5577ada588d3f55538cc49095edeefaa69900472b96ece9f60ac0d1687d28",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/InscricaoTest.java": "ea100d8019b9cfadc7fd65a6cbf5c0a1981e10fad2ff4eb5a71890cd1200f31d",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/MatriculaTest.java": "6b314f59083f0535af8a89224a2851310c80ec58baf395dbe2f466336c577415",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/ParametrosAcademicosTest.java": "0a9f2cac13ab42a06e62d6349f74a7be4136530bcd90127febbce8dd654b306e",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/PlanejamentoTest.java": "6ba5a4bc14930bdfcc1ba3e62e75e285393ae19e2adcbbfa186485ffeccc20b2",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/PlanoInstitucionalTest.java": "96a69d8815077387af6670cced7f989a5df18a8bd6261ac473ace7a63d39c3f9",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/ProfessoresDisciplinasTest.java": "ceea3cac4fe9059ce237a279961715e275210eaf89233cf3909380e521e7cf1c",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/RelatorioAcademicoTest.java": "ba9c5cd8907f16bdfd93fd8f49198d5a63114332e107380d3c7de18afb1a7b2c",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/RematriculaLoteTest.java": "171bc1f79ff03e534b250c56a3c66dc9c383a89cff4c744ca59be344e9b7db31",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/SalaTest.java": "605d0b3110faa681323871f3a6f64abb06e9ae6835ac046fb12232ced38fce41",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/SegurancaTest.java": "d1ed540efa6a12abfe704eeeea95ca089f52f1986ddf967ca0480b39fe8e8d86",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/TempoLetivoTest.java": "bf0e07955f959013ca5f108c75a751f42bf5158d5350486be0da018a5101daf9",
+  "src/test/java/br/edu/cefetmg/scoa/dominio/TransferenciaExternaTest.java": "25f5d5bbd8c501a99b4b447ec529772727586a7cf0e27f8ffc69fd675ca2e03f",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AcessoAcademicoJdbcIT.java": "59fe1e2f9be30c44fa505a2ef09a2a0092e88e1584cea4df7049be5de4c92122",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AcessoTeste.java": "c90e246155e4027d935ae7c860feb174a2445762eac510d784e4d8c07f15416c",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AdministracaoAcessoAcademicoJdbcIT.java": "e6908a59a4cf874cec018f85ab365208aeb1e54f0ed0ae6fdcffd3210622da35",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AjustesAcademicosJdbcIT.java": "8c7f925c8b8fecb30362584ddada2b7e89ab4a834c25aece387a839cbd74e4d7",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AlocacaoJdbcIT.java": "7896b557cf9b5569494a63c9e3ec0d3696b401ae446e91cc824003742baed90c",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/ApoioJdbc.java": "1209060609385ed6fbe80efa56cd2acd6a7fafbcb8effc63e3b5535adc9640f8",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/AtendimentoAlunoJdbcIT.java": "7f3cdd2f6a97338a35438a15e2bfff6a213b82e8b00bf3276d72b9237b42426f",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/BaseAcademicaJdbcIT.java": "b3b75be7884adfbfc06dadf189fbf0abb646e618bd56336ed4f94af76dab7f50",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/CadastroAcademicoJdbcIT.java": "7922bf7f1a8827ce225485c74991e500099629378952a2bcd7b5d6a3f25e5af5",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/CenarioAcademicoTeste.java": "76c9c938496480eed910815f17debf493c204845a027263c24517508f3cd6ec7",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/ConsultasAlunoJdbcIT.java": "73d1c556c7a88d35a4adcbc04921d7f5e55af14f6f8970ec37d519c844438bde",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/DiarioAcademicoJdbcIT.java": "83d54269600d1fffbb55af05bad603e119cbfb25079e558b8e13590ebc5034aa",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/DocumentoAcademicoJdbcIT.java": "357bc70af7148c4adb6fda8f1446d064d649f065126cadce5544e64ac5b12223",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/EquivalenciaJdbcIT.java": "69f527247cdf861391918084c4369d8b6c8fce3c21895169782b1729d779a586",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/GestaoAcademicaJdbcIT.java": "596c205c88027fcf5c7ec6305d819282bedaace65a31b8f07a0859254038700d",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/HorarioAcademicoJdbcIT.java": "fc68d389b7e2494abfc178878e91628a731324f0392b6f74f634fff43f68ba65",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/InscricaoJdbcIT.java": "a2627153ca3857353c715795884c4fc441b775c883ff54c493595cb78665043e",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/MatriculaJdbcIT.java": "9bb9be4d53cd4a19b1de503ee35ccddd2ebe9a94a3faee9381fcf8235b196bed",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/ParametrosAcademicosJdbcIT.java": "098a7d41e4190a1207a19f696887d355d68f2c5de978fb25034351e0b3cf6631",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/PlanejamentoJdbcIT.java": "d9ca5aa07f348b4ce50a98915e2b53c89f61c48f69859e06a01fea4222433330",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/PlanoInstitucionalJdbcIT.java": "18326f646f74bed163e5c04d1f96cc8769ffa92132d4fd0e7c18b0ff0afeeb1b",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/PortalAcademicoJdbcIT.java": "f9859f1435ea1b074aee234a48d7781ad79c12fb2f032b642764727414770605",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/PortalSessoesJdbcIT.java": "09449d82c8b297fcd871684f3ac229d11af6aaa4451db23bbc9f943bf360c05a",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/ProcessoAcademicoJdbcIT.java": "545868f27bfa877ae5063f7cbe77fd8fdad1d15520b7cf40fabe5822594bc8a1",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/ProfessoresDisciplinasJdbcIT.java": "f2161bc61224d31bead78341f7b0d28456c30afe68fa36edd61ace3792de5732",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/RelatorioAcademicoJdbcIT.java": "76b667786d0e25a02928e6f36690e0283405bac86019e77cf706f3c7fe0c4fdf",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/RematriculaLoteJdbcIT.java": "cc85568f16889169349ad226edc41144f69987a0fe5c34af12bba198ff9e231c",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/SalaJdbcIT.java": "2e2fa949e514e8cd80bbe140444bb9b5814a4293b4dab2572870d17db1e0b248",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/SegurancaAcademicaJdbcIT.java": "580337cec5b62ba07eaf78824f9bbdf5aadf1a4db83b878965655a0f77459f87",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/TransferenciaExternaJdbcIT.java": "d0f5677db72ee4fcdb43300ae374d09923381f8b7a2662500940a3d557df3f2a",
+  "src/test/java/br/edu/cefetmg/scoa/persistencia/TransferenciaInternaJdbcIT.java": "08d5af7c6a4cd4483b469458f6dd075649951206d0a59b4354fe96d1469e5652",
+  "src/test/java/br/edu/cefetmg/scoa/web/ApresentacaoWebTest.java": "9e77a94e2f9f30b163091b0f4f7f14622990064208e54d337d96607184a36ab7",
+  "database/SCOA_MySQL8_schema_v7_5.sql": "76280f68d978637cd83f66700074482e57c15450331501d8ddcc35404e1523e4",
+  "database/migrations/V006__matricula_periodo_historico.sql": "f619de9c117090b1d8a287da7201b93c73a3b82c43affb9dcdc2af5530e8baf7",
+  "database/migrations/V007__inscricao_resultado_contexto.sql": "bd77dfb1bffb28152e50e5750d346590619f50bbc520d45807a0497da526d8c7",
+  "database/migrations/V008__equivalencia_manual.sql": "83603cefc239fe5745398d248091fd5198e4f35719f1b3be51f3215e7d84a9cd",
+  "database/migrations/V009__conciliacao_revisao.sql": "6caa770116fcefd08e11d2faf38f3e39f1b4ebd56df3d3907078f78c3cb4b4ac",
+  "database/migrations/V010__cancelamento_inscricao.sql": "c3c954b70f2991d80750e33a984387d46cd5bba974c6ef4a74a5a47d1949041e",
+  "database/migrations/V011__retificacao_e_rematricula.sql": "669c4a5000fe0775cb74cb39d7a45dab418378069f07dc13d1799be37fd14f27",
+  "database/migrations/V012__controle_calendario.sql": "385a5e2c82d7d9412f171175ac763caa102f3b6794bc6c00803e3e14ed24be8d",
+  "database/migrations/V013__autoria_manifestacao.sql": "91f668d0064ef71c9b7b4d9481c75872c2f99c0f7b3468f5cb7d48545648563f",
+  "database/migrations/V014__transferencia_interna.sql": "49d2eb15aaba75facb9990362b8288ae3336e559aad34dc12508d65babd19e37",
+  "database/migrations/V015__solicitacao_documento.sql": "d44312c1899d7eeddcd83f6f9454602b226399e6672d1caaee106e45861dfd1a",
+  "database/migrations/V016__diario_tempos_avaliacoes.sql": "dd9fbf5ed9ceddbe2615ccb32a8cd3d9daac7b93cd78d77705f80d012fb39ef6",
+  "database/migrations/V017__plano_institucional_versionado.sql": "a753b16c141a888427622e75cd0256f425a47fa33cedddc37a1b359449a8d569",
+  "database/migrations/V018__rematricula_lote.sql": "d838491878246eff5d85c0073d9283559d658f80b10fa95c26779fdffcf77cef",
+  "database/migrations/V019__gestao_academica.sql": "b86fbc8f0233a6916bb2ff4eafc6bbcdace214703f1eb6ca736682c1a97ffe0a",
+  "database/migrations/V020__transferencia_externa.sql": "e674b5c61b7c999dc29d5e23ba2a192b42d7329687aa9a20e7c90756c1b63b7b",
+  "database/migrations/V021__horario_independente_sala.sql": "b893f1031b0dbce736a2a913d522f222d4fc6f27d5b74595235f85cd6e45d4f8",
+  "database/migrations/V022__relatorios_academicos.sql": "f95edd889908b6cdac4d3600389ec52481434973cba109dcbf00551a59bca2cd",
+  "database/migrations/V023__administracao_acesso_academico.sql": "9eac2abd17dcaa731d63ba3ae25d9a2bdf439497c854c03ce2f8215291c77b13",
+  "database/migrations/V024__parametros_academicos_versionados.sql": "56113dd0f2aec2e682f5d5e209224413c2df7b11fa50350efb02eaf2604691d6",
+  "database/tests/SCOA_MySQL8_dados_demo_alocacao_v0_2.sql": "ad41e4e15ba7638c7a7309581277d1cceb17101b60a3a46dd350e6c24020e03e",
+  "database/tests/SCOA_MySQL8_schema_v7_5_java_teste.sql": "60de6b53e377dcd47deb9cd0649175179d3f6b2ff79918ee2496fad13034c4c1",
+  "database/tests/SCOA_MySQL8_Teste de integração_v7_5.sql": "925a031db2b97016e57a4e21b3978e38e95c742780082387619c6c5cd66e37dc",
+  "database/tests/SCOA_Testes_Integracao_BD_v7_5.sql": "a58a66448140d68cfc19d05c65144c7be8db5a6a8438075f93a9114c4158060d"
+}

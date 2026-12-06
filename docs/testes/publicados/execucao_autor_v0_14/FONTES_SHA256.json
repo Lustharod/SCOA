@@ -1,0 +1,13 @@
+{
+  "manual_base_commit": "a60d23526a9856dbd3f1da6acebca37e71fba489",
+  "regressao_autor_inicial": {
+    "commit": "3a6167c1b5a32c170116eb6a4935d24ef53e59a2",
+    "unitarios": 206,
+    "integracao": 434
+  },
+  "regressao_final_codex": {
+    "versao": "0.14.0",
+    "manifesto": "../execucao_codex_v0_14/FONTES_SHA256.json"
+  },
+  "nota": "A execução manual ocorreu antes do ajuste apenas de rótulo do protocolo; a versão final foi rechecada integralmente pelo Codex."
+}

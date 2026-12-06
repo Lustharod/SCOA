@@ -89,7 +89,7 @@ final class AcoesAlunoDocenteWeb {
         },id("inscricao","ID da inscrição a encerrar"),texto("motivo","Fundamento do fechamento"));
         a.alterar("docente-retificar",docente,"Solicitar retificação de resultado","Somente o professor da turma propõe a correção de resultado fechado; a coordenação decide. Valem as regras do período de origem.",DOCENTE,(c,f)->{
             long i=f.id("inscricao");var p=new RetificacaoResultado(f.decimal("p1"),f.decimal("p2"),f.decimalOpcional("pf"),f.id("total"),f.numero("presentes"));String motivo=f.obrigatorio("motivo");var r=retificacao(c).preparar(i,p);
-            return gravar(Map.of("Inscrição",i,"Proposta",p,"Resultado proposto",r,"Motivo",motivo),x->retificacao(x).solicitar(i,p,motivo));
+            return gravar(Map.of("Inscrição",i,"Proposta",p,"Resultado proposto",r,"Motivo",motivo),x->Map.of("Protocolo do pedido de retificação",retificacao(x).solicitar(i,p,motivo)));
         },id("inscricao","ID da inscrição encerrada"),decimal("p1","P1 corrigida"),decimal("p2","P2 corrigida"),decimal("pf","PF corrigida, se aplicável").facultativo(),numero("total","Total de minutos considerados"),numero("presentes","Minutos de presença"),texto("motivo","Motivo da retificação"));
         a.consultar("docente-retificacoes",docente,"Histórico de retificações","Propostas e decisões de correção do resultado.",DOCENTE,(c,f)->retificacao(c).historico(f.id("inscricao")),id("inscricao","ID da inscrição"));
     }

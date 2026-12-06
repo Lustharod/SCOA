@@ -1,15 +1,12 @@
-SCOA v0.14.0-SNAPSHOT - portal web acadêmico local em desenvolvimento
-Executor: Codex; rodada manual do autor prevista para o final dos blocos
-Fim: 2026-11-25T16:56:19-03:00 (America/Sao_Paulo)
-Comando: mvn -o -B verify -Pmysql-it
-Resultado: BUILD SUCCESS; duração exibida: 02:53 min
-Java: 25.0.1+8-27; Maven 3.9.11
-Sistema: Windows 11; arquitetura amd64
-MySQL 8.0.46; schema scoa_java_teste; porta 33386; instância nova encerrada ao fim
-Base: DDL de testes v7.5 + V006 a V024
-Tabelas previstas pelo DDL: 104; contagem SQL pós-migração não exportada nesta rodada
-Unitários 206; integração 434; falhas/erros/ignorados zero
-Evidências públicas: RELATORIO.md, RESULTADOS.md, ambiente.txt, FONTES_SHA256.json
-Originais privados: verify-privado.txt, mysql.log, XML/TXT e manifesto SHA-256
-Fixtures SQL são preparação/restauração; não operações auditadas executadas por pessoa no console
-Nenhuma migração de scoa; Word v7.17 preservado
+SCOA 0.14.0 — regressão final Codex
+Data/fim Maven: 06/12/2026 17:07:44 UTC-03:00; duração 10:17 min
+SO Windows 11 amd64; Java OpenJDK 25.0.1; Maven 3.9.11; MySQL 8.0.46
+Schema scoa_java_teste, instância nova porta 33388; autor na porta 33386 preservado
+DDL de testes v7.5 e migrações V006 a V024; nenhuma migração de scoa
+Maven offline verify com perfil mysql-it; cache de dependências isolado
+Unitários: 206, falhas 0, erros 0, ignorados 0
+Integração: 436, falhas 0, erros 0, ignorados 0
+BUILD SUCCESS; 240 hashes de fontes antes/depois idênticos
+Artefato: target/scoa-0.14.0.jar; não é declarado como JAR autocontido
+Relatórios XML/TXT e log completos preservados privadamente por execução
+Contagens históricas não são somadas. Ensaios de recuperação/Safe Updates e aceite manual têm evidências separadas.

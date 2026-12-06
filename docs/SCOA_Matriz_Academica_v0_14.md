@@ -1,8 +1,8 @@
-# Matriz acadêmica — v0.14 em aceitação
+# Matriz acadêmica — v0.14 fechada em 06/12/2026
 
-Rastreabilidade do escopo acadêmico do Word de referência: **28 requisitos funcionais e 30 casos de uso**. O levantamento da v0.13 é a linha de base; as decisões do autor definem os contratos da implementação v0.14. Este documento distingue implementação disponível, evidência automática e aceitação manual pendente.
+Rastreabilidade do escopo acadêmico do Word de referência: **28 requisitos funcionais e 30 casos de uso**. O levantamento da v0.13 é a linha de base; as decisões do autor definem os contratos da implementação v0.14. Este documento distingue implementação, evidência automática e aceite funcional do autor, com ressalvas de cobertura.
 
-**Estado de todos os percursos abaixo:** implementados no protótipo; sujeitos à rodada manual integrada do autor e ao fechamento documental. A existência de código e testes não é registrada como aceitação manual, conclusão do projeto inteiro ou implantação institucional.
+**Estado:** percursos implementados no protótipo e regressão final aprovada (206/436). O autor declarou concluídos os 12 casos integrados no Chrome. No caso 07, B foi manual por plano ausente; plano válido sem oferta tem evidência automática específica. Isso não é teste manual exaustivo de cada CRUD, validação em outro navegador, conclusão dos outros módulos ou implantação institucional.
 
 | Requisito | Caso de uso | Percurso disponível | Principais testes JDBC |
 | --- | --- | --- | --- |
@@ -41,19 +41,19 @@ Todas as classes citadas estão em `src/test/java/br/edu/cefetmg/scoa/persistenc
 
 | Frente | Comportamento e evidência | Situação de aceitação |
 | --- | --- | --- |
-| RF-GE-01/02/03 no Acadêmico | Autenticação, vínculo versus concessão técnica, perfis/contas, geração de sessão, proteção do último administrador. `SegurancaAcademicaJdbcIT`, `AdministracaoAcessoAcademicoJdbcIT`, testes HTTP. | Automática; manual integrada pendente. |
+| RF-GE-01/02/03 no Acadêmico | Autenticação, vínculo versus concessão técnica, perfis/contas, geração de sessão, proteção do último administrador. `SegurancaAcademicaJdbcIT`, `AdministracaoAcessoAcademicoJdbcIT`, testes HTTP. | Regressão final aprovada; caso 01 integrado relatado pelo autor. |
 | RnF-03/05/07 | Propriedade/alcance, preservação de IDs/histórico, conflitos, repetição e rollback de falha de auditoria. | Cobertura nas baterias indicadas; não constitui certificação geral. |
 | RnF-10 | Concorrência de vagas e sessões com conexões distintas; confirmação repetida não duplica gravação. | Cenários testados; carga institucional máxima não medida. |
-| RnF-12 | Portal HTML/CSS local, sem scripts/CDNs externos; renderização selecionada com Edge. | Percurso manual em Chrome/Edge/Firefox ainda pendente. |
+| RnF-12 | Portal HTML/CSS local, sem scripts/CDNs externos; renderização selecionada com Edge. | Aceite do autor somente no Chrome; outro navegador/tela estreita pelo autor não confirmados. |
 | RnF-13/14 e RI-01 | Contrato de chegadas fictícias; eventos repetidos/recusados não corrompem chamadas anteriores; biblioteca impeditiva consumida pelos fluxos acadêmicos. | Simulação/contrato; equipamento e fornecedor reais não conectados. |
-| RnF-15 | Arquivos PDF e XLSX reais, autoria, retrato, hashes, limites e download preservado. | Automática/visual selecionada; conferência manual pendente. |
-| RnF-16 | Doze parâmetros em versões imutáveis e seleção somente para períodos futuros. `ParametrosAcademicosJdbcIT`. | Automática; conferência manual pendente. |
+| RnF-15 | Arquivos PDF e XLSX reais, autoria, retrato, hashes, limites e download preservado. | Regressão/visual selecionada e oito downloads do autor conferidos com os arquivos arquivados. |
+| RnF-16 | Doze parâmetros em versões imutáveis e seleção somente para períodos futuros. `ParametrosAcademicosJdbcIT`. | Automática aprovada e caso 06 funcional relatado pelo autor. |
 | RnF-08/09/11 | Disponibilidade, prazo de resposta e backup/recuperação institucional. | Não declarados como integralmente verificados pelo protótipo local. |
 
 ## Alcance aprovado e pendências reais
 
 O equipamento é fictício. Os documentos aprovados neste recorte são solicitação/acompanhamento de declaração de matrícula e histórico escolar com atendimento da secretaria. Os relatórios MEC são demonstrativos. Emissão/assinatura oficial, envio ao MEC, diploma, conclusão automática de curso e desenvolvimento integral de Biblioteca/Financeiro/RH/Compras/Patrimônio não são presumidos a partir desta matriz.
 
-Faltam a rodada manual integrada do autor, a conferência de divergências, a revisão final do Word e o fechamento da v0.14. Qualquer falha encontrada reabre o item correspondente. A aceitação deve registrar os casos efetivamente executados, sem repetir operações para fabricar capturas.
+A rodada funcional foi encerrada pelo autor em 06/12/2026, com ressalvas de cobertura registradas no relatório. A conferência final identificou B sem plano no caso 07 e transferências em D+8/D+15; não se atribuem ao manual o motivo sem oferta nem os limites exatos D+13/D+14. A regressão automática cobre essas condições. Qualquer falha posterior reabre o item correspondente, sem repetir operações apenas para fabricar capturas.
 
-Para **30/11/2026**, o percurso de apresentação deve mostrar conta única, oferta/inscrição, diário/resultado, gestão e consulta/documento/exportação, usando apenas o que estiver validado. Para **07/12/2026**, fechar divergências, rastreabilidade, documentação e pacote final do escopo aceito. O planejamento da próxima iteração precederá o guia de continuidade, conforme solicitado pelo autor.
+O [plano de entrega de 07/12/2026](SCOA_Plano_Entrega_2026_12_06.md) prioriza documentação, pacote e demonstração do escopo aceito, seguido de cobertura complementar. A data de apresentação de 30/11 é uma referência histórica prevista. O planejamento precede o guia de continuidade.

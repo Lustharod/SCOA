@@ -1,0 +1,44 @@
+{
+  "versao": "0.14.0",
+  "data": "2026-12-06",
+  "estado": "Fontes visuais revisadas, mantidas no acervo privado nesta publicação",
+  "originais_privados": 14,
+  "fontes": [
+    {
+      "origem_nome": "V14_01_conta_vinculos.png",
+      "origem_sha256": "d4af2efb6b48fb994ddd6c7667c58eb2c3530824641288fcbfeda0fa95e651e8",
+      "pagina_selecionada": null,
+      "descricao": "Conta única com vínculos acadêmicos e permissões técnicas vazias."
+    },
+    {
+      "origem_nome": "V14_03_boletim.pdf",
+      "origem_sha256": "55282f13a005cf05ef9680491d38a76d8c6fad13ef16dac487d9564f651ba4da",
+      "pagina_selecionada": 1,
+      "descricao": "Boletim antes da retificação: 300 minutos considerados, 250 presentes e prévia 5,0."
+    },
+    {
+      "origem_nome": "V14_05_diario_auditado.pdf",
+      "origem_sha256": "613b1e001ce3e3f539ebdaf9646885369bc459c0caa6517d7d302edd728ca6a9",
+      "pagina_selecionada": 1,
+      "descricao": "Primeira página da consulta de auditoria; original privado tem 11 páginas."
+    },
+    {
+      "origem_nome": "V14_07_lote.png",
+      "origem_sha256": "ac2bf72304b65f35e5ca480c58671968d075318df59c7dafbcb7c5f8cdd0e760",
+      "pagina_selecionada": null,
+      "descricao": "A renovado; B encaminhado para análise por plano não registrado. Não demonstra o motivo sem oferta."
+    },
+    {
+      "origem_nome": "V14_09_transferencia_interna.png",
+      "origem_sha256": "c7d00b3698880761a998ec157b3b309dfd1cf90da51889e5b830dab60637ed3f",
+      "pagina_selecionada": 3,
+      "descricao": "Página 3 do PDF salvo com extensão .png: disciplina distinta ainda pendente antes do processo formal posterior."
+    },
+    {
+      "origem_nome": "V14_12_historico_exportado.png",
+      "origem_sha256": "efb09f10513c269a4442b70e97e0f4e84318b878e858863c33fe7a7be935e3fe",
+      "pagina_selecionada": null,
+      "descricao": "Consulta do histórico exportado, com origem transferida, novo vínculo e resultados preservados."
+    }
+  ]
+}
